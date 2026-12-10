@@ -1,0 +1,23 @@
+# OpenCode / editor
+.opencode/
+.agents/
+.claude/
+node_modules/
+
+# OS / logs
+Thumbs.db
+desktop.ini
+*.log
+
+# Local application folders created by the career workflow
+applications/
+docs/screens/
+docs/3d-budget.md
+docs/design-brief.md
+docs/3d-brief.md
+
+# Secrets - never commit
+.env
+.env.*
+*.pem
+*.key

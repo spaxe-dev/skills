@@ -1,0 +1,152 @@
+# Workflows
+
+Five chains that turn 88 skills into a working system. Each chain is a sequence with gates - not a prompt to paste. Say the first line, and the skills load as the work reaches them.
+
+---
+
+## 1 · 3D product page, shipped
+
+**Say:** "Build a 3D product page for <product>. Here's the brief."
+
+```
+product-visualization-pipeline   ← the conductor: order, budgets, failure modes
+  → blender-pro-workflow         ← production order for the asset
+  → blender-modeling/materials/lighting/rendering
+  → blender-export               ← glTF, +Y up, applied transforms
+  → threejs-asset-pipeline       ← Draco/meshopt/KTX2, GLB size
+  → threejs-react-three-fiber    ← viewer component
+  → threejs-lighting/loaders/materials
+  → gsap-scrolltrigger + gsap-performance   ← one motion idea
+  → threejs-performance          ← measure, then fix
+  → webapp-testing               ← screenshots at 390/768/1440
+```
+
+**Gates (do not skip):**
+
+| Gate | Pass condition |
+|---|---|
+| Brief | `docs/3d-brief.md` has audience, hero angle, one motion idea |
+| Asset | GLB < 2 MB, < 80k triangles, draw calls < 60 |
+| Viewer | Poster image, Suspense, clamped DPR, disposed on unmount |
+| Motion | `prefers-reduced-motion` renders the final state |
+| Budget | `docs/3d-budget.md` filled with measured frame times |
+
+**Shaders or WebGL effects:** add `threejs-shaders` then `threejs-postprocessing` - and only if the scene is already under budget. Post-processing is the last thing added, first thing cut.
+
+---
+
+## 2 · Interface that looks designed
+
+**Say:** "The pricing page looks AI-generated. Fix it." or "Design a landing page for <thing>."
+
+```
+frontend-design            ← pick ONE aesthetic direction, name a signature element
+  → ui-ux-pro-max          ← optional: palette / font pairing / UX rules for the product type
+  → ui-craft               ← mandatory rules + discovery phase
+  → ui-craft-minimal | -editorial | -dense-dashboard   ← register, if the brief asks
+  → frontend-ui-engineering + tailwind-design-system   ← implementation + tokens
+  → react-best-practices / composition-patterns / motion-framer
+  → webapp-testing         ← screenshots, not source reading
+  → design-critique-loop   ← score /20, fix the 0-rows, max two rounds
+  → web-design-guidelines + accessibility-engineering   ← final gates
+```
+
+**Why this order matters:** `frontend-design` decides *what it should feel like*; `ui-craft` decides *whether the CSS is defensible*. Skip the first and you get competent generic; skip the second and you get an aesthetic with 11px body text.
+
+**The 16/20 rule** from `design-critique-loop`: ship at 16/20 with no zero rows. Rows are hierarchy, typography, colour, layout systems, signature, states, motion, copy, accessibility, craft.
+
+**Explicit invocation:** `@design-critique-loop` on any screen you already built; `@ui-craft` before building.
+
+---
+
+## 3 · Backend from CRUD to production
+
+**Say:** "Design the backend for <feature>" or "Review this API before we ship it."
+
+```
+domain-modeling + codebase-design        ← names, seams, deep modules
+  → architecture-patterns                ← clean/hexagonal/DDD, dependency rule
+  → microservices-patterns               ← only if you actually need distribution
+  → api-and-interface-design + graphql-schema (if GraphQL)
+  → fastapi-expert  OR  nodejs-backend-patterns
+  → supabase-postgres-best-practices + postgresql-table-design
+  → sql-optimization-patterns            ← EXPLAIN before index
+  → mongodb-schema-design + mongodb-query-optimizer + mongodb-connection
+  → redis-core + redis-connections + redis-semantic-cache
+  → auth-implementation-patterns
+  → observability-and-instrumentation
+  → security-and-hardening + differential-review
+  → test-driven-development
+```
+
+**Monolith first.** `microservices-patterns` opens with the strangle-fig and decomposition strategies for a reason: the default answer for a new product is a modular monolith. `architecture-patterns` gives you the boundaries without the network hop.
+
+**MERN specifics:** `mongodb` is the router - it decides whether you need schema design, query optimisation or connection tuning, then hands off. Do not skip `mongodb-schema-design` when modelling embed-vs-reference; that decision is the difference between one query and four.
+
+**Python specifics:** `fastapi-expert` covers async SQLAlchemy sessions, Pydantic v2 validators, JWT flows and async tests, with reference files for each. Pair with `supabase-postgres-best-practices` (rules apply to any Postgres, not just Supabase).
+
+---
+
+## 4 · Feature without AI-drift
+
+**Say:** "Implement <feature> properly." or "Plan this change before writing code."
+
+```
+spec-driven-development        ← what and why, with an explicit out-of-scope list
+  → planning-and-task-breakdown ← atomic tasks, each independently verifiable
+  → test-driven-development     ← RED first, discover the project's real test command
+  → incremental-implementation  ← one thin slice, commit, verify
+  → code-review-and-quality     ← five axes before merge
+  → differential-review         ← security/blast-radius view of the diff (Trail of Bits)
+  → verification-before-completion  ← evidence, not claims
+  → git-workflow-and-versioning + documentation-and-adrs
+  → ci-cd-and-automation + shipping-and-launch
+```
+
+**The anti-drift rule:** every phase produces an artefact in the repo (`SPEC.md`, task list, tests, review notes, ADR). If a phase leaves no artefact, it did not happen - and the next session cannot tell it happened either.
+
+**For a small bug** you do not need the full chain: `systematic-debugging` → `test-driven-development` → `verification-before-completion`. Three skills, still gated.
+
+---
+
+## 5 · Get hired
+
+**Say:** "My applications get no responses." or "Make my GitHub presentable for internships."
+
+```
+github-profile-showcase      ← audit profile + pinned repos, README skeletons, evidence checklist
+  → portfolio-case-study-writer  ← problem → constraints → decisions → measured result
+  → resume-quantifier            ← find/estimate defensible numbers
+  → resume-bullet-writer         ← XYZ/STAR, impact-first
+  → tech-resume-optimizer        ← SWE/intern framing, what engineers screen for
+  → resume-builder               ← Harvard + r/EngineeringResumes formatting base
+  → resume-tailor + resume-ats-optimizer   ← per-posting version + parser check
+  → cover-letter-generator
+  → linkedin-profile-optimizer
+```
+
+**Consistency is the deliverable.** The same project must state the same numbers on GitHub, the resume and LinkedIn. `github-profile-showcase` ends with a checklist that compares all three, because diverging metrics are the fastest way to lose credibility in an interview.
+
+**Per application:** `resume-tailor` produces the tailored version and a change log; `resume-ats-optimizer` scores it against the posting. Keep versions in `applications/<company>/`.
+
+---
+
+## Cross-cutting habits
+
+| Situation | Skill |
+|---|---|
+| The agent claims it's done | `verification-before-completion` |
+| Something broke and the fix "looks obvious" | `systematic-debugging` |
+| The code works but is hard to change | `codebase-design`, then `improve-codebase-architecture` (explicit only) |
+| An interface is dangerous to misuse | `sharp-edges` |
+| Slow page, unknown cause | `performance-optimization` → `react-best-practices` → `threejs-performance` (if 3D) |
+| New service, no monitoring plan | `observability-and-instrumentation` |
+| Shipping tomorrow | `shipping-and-launch` |
+
+## Composing your own chain
+
+1. Pick the **conductor** (the skill that owns ordering): `product-visualization-pipeline`, `design-critique-loop`, or `spec-driven-development`.
+2. Add **one authority per layer** - one design skill, one framework skill, one data skill. Two opinions at the same layer produce drift, not quality.
+3. End every chain with a **gate**: screenshots, tests, or a measured budget. A chain without a gate is just a longer prompt.
+
+Store the chains you use as project skills (`.opencode/skills/<chain>/SKILL.md`) so they are versioned with the project and take precedence over these global ones.

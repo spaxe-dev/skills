@@ -1,0 +1,257 @@
+﻿[
+    {
+        "category":  "dynamic-shell-directive",
+        "file":  "3d\\text-to-blender\\assets\\v0.8.0-chair-validation\\chair_attempt2_overcooked_wood.webp",
+        "match":  "!`"
+    },
+    {
+        "category":  "dynamic-shell-directive",
+        "file":  "3d\\text-to-blender\\assets\\v0.8.0-chair-validation\\chair_FINAL_v0.8.0.webp",
+        "match":  "!`"
+    },
+    {
+        "category":  "dynamic-shell-directive",
+        "file":  "3d\\text-to-blender\\assets\\v1.2.0-validation\\01_broadcaster_too_bright.webp",
+        "match":  "!`"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\security-and-hardening\\SKILL.md",
+        "match":  "eval("
+    },
+    {
+        "category":  "credential-access",
+        "file":  "engineering-practices\\security-and-hardening\\references\\hardening-patterns.md",
+        "match":  "process.env.STRIPE_API_KEY"
+    },
+    {
+        "category":  "destructive",
+        "file":  "engineering-practices\\sharp-edges\\references\\case-studies.md",
+        "match":  "rm -rf /"
+    },
+    {
+        "category":  "destructive",
+        "file":  "engineering-practices\\sharp-edges\\references\\case-studies.md",
+        "match":  "rm -rf /"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\case-studies.md",
+        "match":  "os.system"
+    },
+    {
+        "category":  "destructive",
+        "file":  "engineering-practices\\sharp-edges\\references\\config-patterns.md",
+        "match":  "rm -rf /"
+    },
+    {
+        "category":  "dynamic-shell-directive",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-csharp.md",
+        "match":  "!`"
+    },
+    {
+        "category":  "dynamic-shell-directive",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-javascript.md",
+        "match":  "!`"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-javascript.md",
+        "match":  "eval("
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-javascript.md",
+        "match":  "eval("
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-javascript.md",
+        "match":  "eval("
+    },
+    {
+        "category":  "dynamic-shell-directive",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-kotlin.md",
+        "match":  "!`"
+    },
+    {
+        "category":  "destructive",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-php.md",
+        "match":  "rm -rf /"
+    },
+    {
+        "category":  "destructive",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-python.md",
+        "match":  "rm -rf /"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-python.md",
+        "match":  "eval("
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-python.md",
+        "match":  "eval("
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-python.md",
+        "match":  "subprocess.Popen"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-python.md",
+        "match":  "eval("
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-python.md",
+        "match":  "subprocess.run"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-python.md",
+        "match":  "subprocess.run"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-python.md",
+        "match":  "eval("
+    },
+    {
+        "category":  "destructive",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-ruby.md",
+        "match":  "rm -rf /"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-ruby.md",
+        "match":  "eval("
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-ruby.md",
+        "match":  "eval("
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-ruby.md",
+        "match":  "eval("
+    },
+    {
+        "category":  "dynamic-shell-directive",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-swift.md",
+        "match":  "!`"
+    },
+    {
+        "category":  "dynamic-shell-directive",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-swift.md",
+        "match":  "!`"
+    },
+    {
+        "category":  "dynamic-shell-directive",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-swift.md",
+        "match":  "!`"
+    },
+    {
+        "category":  "dynamic-shell-directive",
+        "file":  "engineering-practices\\sharp-edges\\references\\lang-swift.md",
+        "match":  "!`"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\language-specific.md",
+        "match":  "eval("
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\language-specific.md",
+        "match":  "eval("
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "engineering-practices\\sharp-edges\\references\\language-specific.md",
+        "match":  "eval("
+    },
+    {
+        "category":  "dynamic-shell-directive",
+        "file":  "frontend\\ui-ux-pro-max\\data\\stacks\\nuxtjs.csv",
+        "match":  "!`"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\ui-ux-pro-max\\scripts\\tests\\test_catalog_refresh.py",
+        "match":  "subprocess.run"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\ui-ux-pro-max\\scripts\\tests\\test_core.py",
+        "match":  "subprocess.Popen"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\ui-ux-pro-max\\scripts\\tests\\test_design_system_preview.py",
+        "match":  "subprocess.run"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\ui-ux-pro-max\\scripts\\tests\\test_design_system_stack.py",
+        "match":  "subprocess.run"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\ui-ux-pro-max\\scripts\\tests\\test_design_system_tokens.py",
+        "match":  "subprocess.run"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\ui-ux-pro-max\\scripts\\tests\\test_design_system_tokens.py",
+        "match":  "subprocess.run"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\ui-ux-pro-max\\scripts\\tests\\test_ime_composition.py",
+        "match":  "subprocess.run"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\ui-ux-pro-max\\scripts\\tests\\test_rtl_support.py",
+        "match":  "subprocess.run"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\ui-ux-pro-max\\scripts\\tests\\test_rtl_support.py",
+        "match":  "subprocess.run"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\ui-ux-pro-max\\scripts\\tests\\test_rtl_support.py",
+        "match":  "subprocess.run"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\ui-ux-pro-max\\scripts\\tests\\test_rtl_support.py",
+        "match":  "subprocess.run"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\ui-ux-pro-max\\scripts\\tests\\test_rtl_support.py",
+        "match":  "subprocess.run"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\ui-ux-pro-max\\scripts\\tests\\test_search_cli_options.py",
+        "match":  "subprocess.run"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\webapp-testing\\scripts\\with_server.py",
+        "match":  "subprocess.Popen"
+    },
+    {
+        "category":  "eval-exec",
+        "file":  "frontend\\webapp-testing\\scripts\\with_server.py",
+        "match":  "subprocess.run"
+    }
+]

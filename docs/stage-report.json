@@ -1,0 +1,1236 @@
+[
+    {
+        "id":  "threejs-fundamentals",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/CloudAI-X/threejs-skills",
+        "upstream_path":  "CloudAI-X__threejs-skills/skills/threejs-fundamentals",
+        "installs":  37900,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  23598
+    },
+    {
+        "id":  "threejs-materials",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/CloudAI-X/threejs-skills",
+        "upstream_path":  "CloudAI-X__threejs-skills/skills/threejs-materials",
+        "installs":  34600,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  26722
+    },
+    {
+        "id":  "threejs-lighting",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/CloudAI-X/threejs-skills",
+        "upstream_path":  "CloudAI-X__threejs-skills/skills/threejs-lighting",
+        "installs":  32500,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  23467
+    },
+    {
+        "id":  "threejs-loaders",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/CloudAI-X/threejs-skills",
+        "upstream_path":  "CloudAI-X__threejs-skills/skills/threejs-loaders",
+        "installs":  30500,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  22165
+    },
+    {
+        "id":  "threejs-shaders",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/CloudAI-X/threejs-skills",
+        "upstream_path":  "CloudAI-X__threejs-skills/skills/threejs-shaders",
+        "installs":  35400,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  26503
+    },
+    {
+        "id":  "threejs-postprocessing",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/CloudAI-X/threejs-skills",
+        "upstream_path":  "CloudAI-X__threejs-skills/skills/threejs-postprocessing",
+        "installs":  32600,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  27097
+    },
+    {
+        "id":  "threejs-animation",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/CloudAI-X/threejs-skills",
+        "upstream_path":  "CloudAI-X__threejs-skills/skills/threejs-animation",
+        "installs":  41300,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  21367
+    },
+    {
+        "id":  "threejs-interaction",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/CloudAI-X/threejs-skills",
+        "upstream_path":  "CloudAI-X__threejs-skills/skills/threejs-interaction",
+        "installs":  32300,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  22313
+    },
+    {
+        "id":  "threejs-performance",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/CloudAI-X/threejs-skills",
+        "upstream_path":  "CloudAI-X__threejs-skills/skills/threejs-performance",
+        "installs":  19500,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  25315
+    },
+    {
+        "id":  "threejs-react-three-fiber",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/CloudAI-X/threejs-skills",
+        "upstream_path":  "CloudAI-X__threejs-skills/skills/threejs-react-three-fiber",
+        "installs":  19100,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  30002
+    },
+    {
+        "id":  "threejs-asset-pipeline",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/CloudAI-X/threejs-skills",
+        "upstream_path":  "CloudAI-X__threejs-skills/skills/threejs-asset-pipeline",
+        "installs":  18100,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  18013
+    },
+    {
+        "id":  "gsap-core",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/greensock/gsap-skills",
+        "upstream_path":  "greensock__gsap-skills/skills/gsap-core",
+        "installs":  111800,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  14792
+    },
+    {
+        "id":  "gsap-timeline",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/greensock/gsap-skills",
+        "upstream_path":  "greensock__gsap-skills/skills/gsap-timeline",
+        "installs":  103500,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  4394
+    },
+    {
+        "id":  "gsap-scrolltrigger",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/greensock/gsap-skills",
+        "upstream_path":  "greensock__gsap-skills/skills/gsap-scrolltrigger",
+        "installs":  106800,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  18390
+    },
+    {
+        "id":  "gsap-react",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/greensock/gsap-skills",
+        "upstream_path":  "greensock__gsap-skills/skills/gsap-react",
+        "installs":  97600,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  6565
+    },
+    {
+        "id":  "gsap-performance",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/greensock/gsap-skills",
+        "upstream_path":  "greensock__gsap-skills/skills/gsap-performance",
+        "installs":  102600,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  4139
+    },
+    {
+        "id":  "blender-pro-workflow",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/roble3/cc-blender-skill",
+        "upstream_path":  "roble3__cc-blender-skill/plugin/skills/blender-pro-workflow",
+        "installs":  3400,
+        "status":  "ok",
+        "issues":  [
+                       "stripped allowed-tools"
+                   ],
+        "files":  2,
+        "bytes":  20412
+    },
+    {
+        "id":  "blender-modeling",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/roble3/cc-blender-skill",
+        "upstream_path":  "roble3__cc-blender-skill/plugin/skills/blender-modeling",
+        "installs":  6400,
+        "status":  "ok",
+        "issues":  [
+                       "stripped allowed-tools"
+                   ],
+        "files":  2,
+        "bytes":  24503
+    },
+    {
+        "id":  "blender-materials",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/roble3/cc-blender-skill",
+        "upstream_path":  "roble3__cc-blender-skill/plugin/skills/blender-materials",
+        "installs":  4900,
+        "status":  "ok",
+        "issues":  [
+                       "stripped allowed-tools"
+                   ],
+        "files":  2,
+        "bytes":  33917
+    },
+    {
+        "id":  "blender-lighting",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/roble3/cc-blender-skill",
+        "upstream_path":  "roble3__cc-blender-skill/plugin/skills/blender-lighting",
+        "installs":  3600,
+        "status":  "ok",
+        "issues":  [
+                       "stripped allowed-tools"
+                   ],
+        "files":  2,
+        "bytes":  31811
+    },
+    {
+        "id":  "blender-rendering",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/roble3/cc-blender-skill",
+        "upstream_path":  "roble3__cc-blender-skill/plugin/skills/blender-rendering",
+        "installs":  3800,
+        "status":  "ok",
+        "issues":  [
+                       "stripped allowed-tools"
+                   ],
+        "files":  2,
+        "bytes":  21869
+    },
+    {
+        "id":  "blender-export",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/roble3/cc-blender-skill",
+        "upstream_path":  "roble3__cc-blender-skill/plugin/skills/blender-export",
+        "installs":  4000,
+        "status":  "ok",
+        "issues":  [
+                       "stripped allowed-tools"
+                   ],
+        "files":  5,
+        "bytes":  44724
+    },
+    {
+        "id":  "text-to-blender",
+        "category":  "3d",
+        "kind":  "upstream",
+        "origin":  "github.com/roble3/cc-blender-skill",
+        "upstream_path":  "roble3__cc-blender-skill/plugin/skills/text-to-blender",
+        "installs":  3100,
+        "status":  "ok",
+        "issues":  [
+                       "stripped allowed-tools"
+                   ],
+        "files":  45,
+        "bytes":  576258
+    },
+    {
+        "id":  "frontend-design",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/anthropics/skills",
+        "upstream_path":  "skills/skills/frontend-design",
+        "installs":  1200000,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  2,
+        "bytes":  19564
+    },
+    {
+        "id":  "ui-craft",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/educlopez/ui-craft",
+        "upstream_path":  "educlopez__ui-craft/cli/assets/opencode/skills/ui-craft",
+        "installs":  null,
+        "status":  "ok",
+        "issues":  [
+                       "description curated",
+                       "repaired upstream example link"
+                   ],
+        "files":  36,
+        "bytes":  500736
+    },
+    {
+        "id":  "ui-craft-minimal",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/educlopez/ui-craft",
+        "upstream_path":  "educlopez__ui-craft/cli/assets/opencode/skills/ui-craft-minimal",
+        "installs":  null,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  1,
+        "bytes":  4825
+    },
+    {
+        "id":  "ui-craft-editorial",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/educlopez/ui-craft",
+        "upstream_path":  "educlopez__ui-craft/cli/assets/opencode/skills/ui-craft-editorial",
+        "installs":  null,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  1,
+        "bytes":  5276
+    },
+    {
+        "id":  "ui-craft-dense-dashboard",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/educlopez/ui-craft",
+        "upstream_path":  "educlopez__ui-craft/cli/assets/opencode/skills/ui-craft-dense-dashboard",
+        "installs":  null,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  1,
+        "bytes":  5632
+    },
+    {
+        "id":  "web-design-guidelines",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/vercel-labs/agent-skills",
+        "upstream_path":  "agent-skills/skills/web-design-guidelines",
+        "installs":  965700,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  2,
+        "bytes":  10132
+    },
+    {
+        "id":  "react-best-practices",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/vercel-labs/agent-skills",
+        "upstream_path":  "agent-skills/skills/react-best-practices",
+        "installs":  977500,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  76,
+        "bytes":  230383
+    },
+    {
+        "id":  "composition-patterns",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/vercel-labs/agent-skills",
+        "upstream_path":  "agent-skills/skills/composition-patterns",
+        "installs":  500100,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  14,
+        "bytes":  50339
+    },
+    {
+        "id":  "react-view-transitions",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/vercel-labs/agent-skills",
+        "upstream_path":  "agent-skills/skills/react-view-transitions",
+        "installs":  221100,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  9,
+        "bytes":  121871
+    },
+    {
+        "id":  "frontend-ui-engineering",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/frontend-ui-engineering",
+        "installs":  96700,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  2,
+        "bytes":  18142
+    },
+    {
+        "id":  "accessibility-engineering",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/accessibility-engineering",
+        "installs":  10900,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  3,
+        "bytes":  21463
+    },
+    {
+        "id":  "tailwind-design-system",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/wshobson/agents",
+        "upstream_path":  "wshobson__agents/plugins/frontend-mobile-development/skills/tailwind-design-system",
+        "installs":  78300,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  3,
+        "bytes":  24059
+    },
+    {
+        "id":  "ui-ux-pro-max",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "upstream_path":  "nextlevelbuilder__ui-ux-pro-max-skill/.claude/skills/ui-ux-pro-max",
+        "installs":  503300,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  89,
+        "bytes":  3845091
+    },
+    {
+        "id":  "typescript-advanced-types",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/wshobson/agents",
+        "upstream_path":  "wshobson__agents/plugins/javascript-typescript/skills/typescript-advanced-types",
+        "installs":  106500,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  2,
+        "bytes":  17062
+    },
+    {
+        "id":  "motion-framer",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/freshtechbro/claudedesignskills",
+        "upstream_path":  "claudedesignskills/.claude/skills/motion-framer",
+        "installs":  7600,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  4,
+        "bytes":  71025
+    },
+    {
+        "id":  "webapp-testing",
+        "category":  "frontend",
+        "kind":  "upstream",
+        "origin":  "github.com/anthropics/skills",
+        "upstream_path":  "skills/skills/webapp-testing",
+        "installs":  228800,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  6,
+        "bytes":  22394
+    },
+    {
+        "id":  "mongodb",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/mongodb/agent-skills",
+        "upstream_path":  "mongodb__agent-skills/skills/mongodb",
+        "installs":  301,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  3,
+        "bytes":  38414
+    },
+    {
+        "id":  "mongodb-schema-design",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/mongodb/agent-skills",
+        "upstream_path":  "mongodb__agent-skills/skills/mongodb-schema-design",
+        "installs":  7800,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  21,
+        "bytes":  122062
+    },
+    {
+        "id":  "mongodb-query-optimizer",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/mongodb/agent-skills",
+        "upstream_path":  "mongodb__agent-skills/skills/mongodb-query-optimizer",
+        "installs":  8200,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  5,
+        "bytes":  25155
+    },
+    {
+        "id":  "mongodb-connection",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/mongodb/agent-skills",
+        "upstream_path":  "mongodb__agent-skills/skills/mongodb-connection",
+        "installs":  6100,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  2,
+        "bytes":  22644
+    },
+    {
+        "id":  "supabase-postgres-best-practices",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/supabase/agent-skills",
+        "upstream_path":  "supabase__agent-skills/skills/supabase-postgres-best-practices",
+        "installs":  515700,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  36,
+        "bytes":  62007
+    },
+    {
+        "id":  "postgresql-table-design",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/wshobson/agents",
+        "upstream_path":  "wshobson__agents/plugins/database-design/skills/postgresql-table-design",
+        "installs":  30200,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  2,
+        "bytes":  20145
+    },
+    {
+        "id":  "sql-optimization-patterns",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/wshobson/agents",
+        "upstream_path":  "wshobson__agents/plugins/developer-essentials/skills/sql-optimization-patterns",
+        "installs":  21600,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  2,
+        "bytes":  12911
+    },
+    {
+        "id":  "redis-core",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/redis/agent-skills",
+        "upstream_path":  "redis__agent-skills/skills/redis-core",
+        "installs":  5200,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  3,
+        "bytes":  6833
+    },
+    {
+        "id":  "redis-connections",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/redis/agent-skills",
+        "upstream_path":  "redis__agent-skills/skills/redis-connections",
+        "installs":  3600,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  6,
+        "bytes":  13189
+    },
+    {
+        "id":  "redis-semantic-cache",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/redis/agent-skills",
+        "upstream_path":  "redis__agent-skills/skills/redis-semantic-cache",
+        "installs":  2400,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  3,
+        "bytes":  7799
+    },
+    {
+        "id":  "redis-security",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/redis/agent-skills",
+        "upstream_path":  "redis__agent-skills/skills/redis-security",
+        "installs":  3100,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  4,
+        "bytes":  6943
+    },
+    {
+        "id":  "fastapi-expert",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/jeffallan/claude-skills",
+        "upstream_path":  "jeffallan__claude-skills/plugin/skills/fastapi-expert",
+        "installs":  6900,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  7,
+        "bytes":  55538
+    },
+    {
+        "id":  "nodejs-backend-patterns",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/wshobson/agents",
+        "upstream_path":  "wshobson__agents/plugins/javascript-typescript/skills/nodejs-backend-patterns",
+        "installs":  52200,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  3,
+        "bytes":  26401
+    },
+    {
+        "id":  "architecture-patterns",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/wshobson/agents",
+        "upstream_path":  "wshobson__agents/plugins/backend-development/skills/architecture-patterns",
+        "installs":  26700,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  3,
+        "bytes":  34527
+    },
+    {
+        "id":  "microservices-patterns",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/wshobson/agents",
+        "upstream_path":  "wshobson__agents/plugins/backend-development/skills/microservices-patterns",
+        "installs":  14400,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  2,
+        "bytes":  16713
+    },
+    {
+        "id":  "auth-implementation-patterns",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/wshobson/agents",
+        "upstream_path":  "wshobson__agents/plugins/developer-essentials/skills/auth-implementation-patterns",
+        "installs":  22000,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  2,
+        "bytes":  16871
+    },
+    {
+        "id":  "api-and-interface-design",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/api-and-interface-design",
+        "installs":  90600,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  14938
+    },
+    {
+        "id":  "graphql-schema",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/apollographql/skills",
+        "upstream_path":  "apollographql__skills/skills/graphql-schema",
+        "installs":  4800,
+        "status":  "ok",
+        "issues":  [
+                       "stripped allowed-tools",
+                       "description curated"
+                   ],
+        "files":  6,
+        "bytes":  42771
+    },
+    {
+        "id":  "observability-and-instrumentation",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/observability-and-instrumentation",
+        "installs":  80500,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  2,
+        "bytes":  19069
+    },
+    {
+        "id":  "domain-modeling",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/mattpocock/skills",
+        "upstream_path":  "mattpocock-skills/skills/engineering/domain-modeling",
+        "installs":  1100000,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  4,
+        "bytes":  9199
+    },
+    {
+        "id":  "codebase-design",
+        "category":  "backend",
+        "kind":  "upstream",
+        "origin":  "github.com/mattpocock/skills",
+        "upstream_path":  "mattpocock-skills/skills/engineering/codebase-design",
+        "installs":  1100000,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  4,
+        "bytes":  11800
+    },
+    {
+        "id":  "resume-builder",
+        "category":  "resume-career",
+        "kind":  "upstream",
+        "origin":  "github.com/dabydat/resume-builder-skill",
+        "upstream_path":  "dabydat__resume-builder-skill/skill",
+        "installs":  null,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  5,
+        "bytes":  41588
+    },
+    {
+        "id":  "resume-ats-optimizer",
+        "category":  "resume-career",
+        "kind":  "upstream",
+        "origin":  "github.com/paramchoudhary/resumeskills",
+        "upstream_path":  "paramchoudhary__resumeskills/skills/resume-ats-optimizer",
+        "installs":  18000,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  1,
+        "bytes":  9371
+    },
+    {
+        "id":  "resume-bullet-writer",
+        "category":  "resume-career",
+        "kind":  "upstream",
+        "origin":  "github.com/paramchoudhary/resumeskills",
+        "upstream_path":  "paramchoudhary__resumeskills/skills/resume-bullet-writer",
+        "installs":  16300,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  1,
+        "bytes":  14475
+    },
+    {
+        "id":  "resume-quantifier",
+        "category":  "resume-career",
+        "kind":  "upstream",
+        "origin":  "github.com/paramchoudhary/resumeskills",
+        "upstream_path":  "paramchoudhary__resumeskills/skills/resume-quantifier",
+        "installs":  13100,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  1,
+        "bytes":  8662
+    },
+    {
+        "id":  "resume-tailor",
+        "category":  "resume-career",
+        "kind":  "upstream",
+        "origin":  "github.com/paramchoudhary/resumeskills",
+        "upstream_path":  "paramchoudhary__resumeskills/skills/resume-tailor",
+        "installs":  15500,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  1,
+        "bytes":  9570
+    },
+    {
+        "id":  "tech-resume-optimizer",
+        "category":  "resume-career",
+        "kind":  "upstream",
+        "origin":  "github.com/paramchoudhary/resumeskills",
+        "upstream_path":  "paramchoudhary__resumeskills/skills/tech-resume-optimizer",
+        "installs":  15100,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  1,
+        "bytes":  10751
+    },
+    {
+        "id":  "linkedin-profile-optimizer",
+        "category":  "resume-career",
+        "kind":  "upstream",
+        "origin":  "github.com/paramchoudhary/resumeskills",
+        "upstream_path":  "paramchoudhary__resumeskills/skills/linkedin-profile-optimizer",
+        "installs":  15400,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  1,
+        "bytes":  10358
+    },
+    {
+        "id":  "cover-letter-generator",
+        "category":  "resume-career",
+        "kind":  "upstream",
+        "origin":  "github.com/paramchoudhary/resumeskills",
+        "upstream_path":  "paramchoudhary__resumeskills/skills/cover-letter-generator",
+        "installs":  13300,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  1,
+        "bytes":  9354
+    },
+    {
+        "id":  "portfolio-case-study-writer",
+        "category":  "resume-career",
+        "kind":  "upstream",
+        "origin":  "github.com/paramchoudhary/resumeskills",
+        "upstream_path":  "paramchoudhary__resumeskills/skills/portfolio-case-study-writer",
+        "installs":  12600,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  1,
+        "bytes":  9205
+    },
+    {
+        "id":  "test-driven-development",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/test-driven-development",
+        "installs":  88400,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  2,
+        "bytes":  24528
+    },
+    {
+        "id":  "code-review-and-quality",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/code-review-and-quality",
+        "installs":  104500,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  4,
+        "bytes":  54859
+    },
+    {
+        "id":  "systematic-debugging",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/obra/superpowers",
+        "upstream_path":  "superpowers/skills/systematic-debugging",
+        "installs":  369800,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  6,
+        "bytes":  29347
+    },
+    {
+        "id":  "verification-before-completion",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/obra/superpowers",
+        "upstream_path":  "superpowers/skills/verification-before-completion",
+        "installs":  310200,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  3646
+    },
+    {
+        "id":  "git-workflow-and-versioning",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/git-workflow-and-versioning",
+        "installs":  85700,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  2,
+        "bytes":  19480
+    },
+    {
+        "id":  "ci-cd-and-automation",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/ci-cd-and-automation",
+        "installs":  83900,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  11677
+    },
+    {
+        "id":  "documentation-and-adrs",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/documentation-and-adrs",
+        "installs":  91000,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  13675
+    },
+    {
+        "id":  "spec-driven-development",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/spec-driven-development",
+        "installs":  92400,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  1,
+        "bytes":  17003
+    },
+    {
+        "id":  "planning-and-task-breakdown",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/planning-and-task-breakdown",
+        "installs":  91000,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  2,
+        "bytes":  14476
+    },
+    {
+        "id":  "incremental-implementation",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/incremental-implementation",
+        "installs":  88000,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  2,
+        "bytes":  13428
+    },
+    {
+        "id":  "performance-optimization",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/performance-optimization",
+        "installs":  93300,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  3,
+        "bytes":  39890
+    },
+    {
+        "id":  "security-and-hardening",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/security-and-hardening",
+        "installs":  101700,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  3,
+        "bytes":  46685
+    },
+    {
+        "id":  "shipping-and-launch",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/addyosmani/agent-skills",
+        "upstream_path":  "addy-agent-skills/skills/shipping-and-launch",
+        "installs":  83800,
+        "status":  "ok",
+        "issues":  [
+
+                   ],
+        "files":  5,
+        "bytes":  49373
+    },
+    {
+        "id":  "differential-review",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/trailofbits/skills",
+        "upstream_path":  "trailofbits__skills/plugins/differential-review/skills/differential-review",
+        "installs":  null,
+        "status":  "ok",
+        "issues":  [
+                       "stripped allowed-tools"
+                   ],
+        "files":  7,
+        "bytes":  36532
+    },
+    {
+        "id":  "sharp-edges",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/trailofbits/skills",
+        "upstream_path":  "trailofbits__skills/plugins/sharp-edges/skills/sharp-edges",
+        "installs":  null,
+        "status":  "ok",
+        "issues":  [
+                       "stripped allowed-tools"
+                   ],
+        "files":  19,
+        "bytes":  130497
+    },
+    {
+        "id":  "improve-codebase-architecture",
+        "category":  "engineering-practices",
+        "kind":  "upstream",
+        "origin":  "github.com/mattpocock/skills",
+        "upstream_path":  "mattpocock-skills/skills/engineering/improve-codebase-architecture",
+        "installs":  1400000,
+        "status":  "ok",
+        "issues":  [
+                       "description curated"
+                   ],
+        "files":  3,
+        "bytes":  13005
+    },
+    {
+        "id":  "design-critique-loop",
+        "category":  "frontend",
+        "kind":  "authored",
+        "origin":  "this repository",
+        "upstream_path":  "",
+        "installs":  null,
+        "status":  "ok",
+        "issues":  [
+                       "original workflow skill"
+                   ],
+        "files":  1,
+        "bytes":  5589
+    },
+    {
+        "id":  "github-profile-showcase",
+        "category":  "resume-career",
+        "kind":  "authored",
+        "origin":  "this repository",
+        "upstream_path":  "",
+        "installs":  null,
+        "status":  "ok",
+        "issues":  [
+                       "original workflow skill"
+                   ],
+        "files":  1,
+        "bytes":  4904
+    },
+    {
+        "id":  "product-visualization-pipeline",
+        "category":  "3d",
+        "kind":  "authored",
+        "origin":  "this repository",
+        "upstream_path":  "",
+        "installs":  null,
+        "status":  "ok",
+        "issues":  [
+                       "original workflow skill"
+                   ],
+        "files":  1,
+        "bytes":  6742
+    }
+]
