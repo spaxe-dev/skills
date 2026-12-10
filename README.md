@@ -1,4 +1,4 @@
-# OpenCode Skill Arsenal
+# skills
 
 A curated, security-reviewed library of **88 agent skills** for OpenCode, built for a 3D / frontend / backend / career workflow. Every skill was downloaded, read, scored and audited before it was installed — nothing here was added because a list said it was popular.
 
@@ -25,8 +25,8 @@ C:\Users\<you>\.config\opencode\skills\
 OpenCode discovers `~/.config/opencode/skills/**/SKILL.md` automatically. To install from a fresh clone:
 
 ```powershell
-git clone https://github.com/<you>/opencode-skill-arsenal.git
-cd opencode-skill-arsenal
+git clone https://github.com/spaxe-dev/skills.git
+cd skills
 powershell -ExecutionPolicy Bypass -File scripts\install.ps1
 ```
 
