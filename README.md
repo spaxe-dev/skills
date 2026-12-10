@@ -34,12 +34,12 @@ The installer never overwrites an existing skill ID and never runs anything from
 
 ## How skills activate (read this once)
 
-A skill is **not** injected into every prompt. At each model step OpenCode sends only the skill's **ID + name + description** (roughly 30–70 tokens each). The full `SKILL.md` body is loaded only when:
+A skill is **not** injected into every prompt. At each model step OpenCode sends only the skill's **ID + name + description**. The full `SKILL.md` body is loaded only when:
 
 1. the model decides the description matches the task and calls the `skill` tool, or
 2. you invoke it explicitly.
 
-With 88 skills that is roughly **3.5k tokens of descriptions per step** — small against a 1M context, but not free. See [Token cost](#token-cost) for how to trim.
+Measured on this library: **~9.2k tokens of descriptions per step** (~0.9% of a 1M context). Prompt caching makes that cheap after the first step — at this model's cache-read rate it is roughly $0.00003 per step — but it is not zero, and it grows with every skill you add. See [Token cost](#token-cost) for the levers.
 
 ### Invoke explicitly
 
@@ -104,15 +104,37 @@ The selection rule was **authority first, adoption second, depth third**:
 
 ## Token cost
 
-| Situation | Approx. cost per step |
+| Situation | Measured cost |
 |---|---|
-| All 88 descriptions advertised | ~3.5k tokens (prompt-cached after the first step) |
-| One skill loaded | +1–4k tokens, once |
-| Skill + its references | +3–15k tokens, on demand |
+| All 88 descriptions advertised, every model step | **~9.2k tokens** (prompt-cached after step 1) |
+| One skill body loaded | +1–4k tokens, once |
+| Skill + its `references/` | +3–15k tokens, on demand |
 
-To shrink the advertised list, either set `metadata.opencode/autoinvoke: false` in the front matter of skills you only want to call explicitly, or deny patterns in `permissions` as shown above. Deleting a directory removes the skill entirely — the descriptions stop being sent.
+88 skills with rich descriptions is the price of good auto-activation. Three levers, cheapest first:
 
-Recommended trim if you mostly do frontend: drop `blender-*` (7), `redis-*` beyond `redis-core`, and the three `ui-craft-*` variants; that removes ~11 descriptions and keeps every capability reachable by `@id`… at the cost of auto-discovery for those IDs.
+**1 · Delete a category you don't use** — the largest single saving, and it removes dead weight rather than degrading trigger quality:
+
+```powershell
+$s = "$env:USERPROFILE\.config\opencode\skills"
+Remove-Item "$s\3d\blender-*" -Recurse     # 7 skills, ~700 tokens
+Remove-Item "$s\frontend\ui-craft-minimal","$s\frontend\ui-craft-editorial","$s\frontend\ui-craft-dense-dashboard" -Recurse
+```
+
+**2 · Trim descriptions to a cap** — keeps every skill loadable by `@id`, shortens what is advertised:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File scripts\trim-descriptions.ps1 -DryRun
+powershell -ExecutionPolicy Bypass -File scripts\trim-descriptions.ps1 -MaxChars 220
+```
+
+**3 · Hide a skill from auto-invocation** — it stays registered and loadable by ID, but its description is not sent:
+
+```yaml
+metadata:
+  opencode/autoinvoke: false
+```
+
+Do **not** trim descriptions of the skills you rely on for auto-activation (`ui-craft`, `frontend-design`, `threejs-*`, `fastapi-expert`, `resume-tailor`); a description that no longer names its triggers is a skill that never fires.
 
 ## Repository layout
 
