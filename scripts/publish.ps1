@@ -34,11 +34,19 @@ Write-Host "Authenticated as: $owner"
 
 $visibility = if ($Public) { "--public" } else { "--private" }
 
-# create only if it does not exist yet
-& $gh repo view "$owner/$Name" --json name 2>$null | Out-Null
-if ($LASTEXITCODE -ne 0) {
-  Write-Host "Creating $owner/$Name ($visibility.TrimStart('-'))..."
+# create only if it does not exist yet (gh writes to stderr on 404, which trips Stop mode)
+$exists = $false
+try {
+  & $gh repo view "$owner/$Name" --json name 1>$null 2>$null
+  $exists = ($LASTEXITCODE -eq 0)
+} catch {
+  $exists = $false
+}
+
+if (-not $exists) {
+  Write-Host "Creating $owner/$Name ($($visibility.TrimStart('-'))))..."
   & $gh repo create "$Name" $visibility --description $Description --source . --remote origin --disable-wiki
+  if ($LASTEXITCODE -ne 0) { throw "gh repo create failed" }
 } else {
   Write-Host "Repository already exists; ensuring remote..."
   $remotes = (& git remote) -split "`n"
