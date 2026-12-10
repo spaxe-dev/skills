@@ -10,9 +10,9 @@
     powershell -ExecutionPolicy Bypass -File scripts\publish.ps1 -Name my-skills -Public
 #>
 param(
-  sstring]$Name = "opencode-skill-arsenal",
-  sstring]$Description = "Curated, security-reviewed agent skills for OpenCode: 3D, frontend, backend, career and engineering practice",
-  sswitch]$Public
+  [string]$Name = "skills",
+  [string]$Description = "Curated, security-reviewed agent skills for OpenCode: 3D, frontend, backend, career and engineering practice",
+  [switch]$Public
 )
 
 $ErrorActionPreference = "Stop"
