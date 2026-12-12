@@ -58,4 +58,4 @@ To make foreign skills behave correctly under OpenCode's discovery model, the fo
 
 If you re-pull upstream, expect to re-apply these. `scripts/verify.ps1` catches broken links and missing descriptions after an update.
 
-| github.com/backnotprop/pstack | 59 portable pstack engineering skills; the existing `create-verification-skill` entry is shared | MIT (see `pstack/LICENSE`) |
+| github.com/backnotprop/pstack | 59 portable pstack engineering skills; the existing `create-verification-skill` entry is shared (upstream revision `94ebba6275c36a116d99b2057deb94ae8123bcd4`) | MIT (see `pstack/LICENSE`) |
