@@ -1,6 +1,6 @@
 # Skill catalogue
 
-88 installed skills. **Installs** is the skills.sh installation count at research time (10 Dec 2026) - evidence of adoption, not a quality score. Skills marked *authored* were written for this library.
+134 installed skills. **Installs** is the skills.sh installation count at research time (10 Dec 2026) - evidence of adoption, not a quality score. Skills marked *authored* were written for this library.
 
 ## 3D & Motion (`3d/`)
 
@@ -115,3 +115,53 @@
 | `test-driven-development` | addyosmani/agent-skills | 88,400 | Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove... |
 | `verification-before-completion` | obra/superpowers | 310,200 | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before ma... |
 
+## Anti-Slop (`unslop/`)
+
+| ID | Source | Installs | What it does |
+|---|---|---|---|
+| `afk` | jakubkrehel/skills | 9,700 | Works through a project while you're away, finding improvements and new ideas, building the best of them on a local branch and leaving a report for when you're back. |
+| `animate` | emilkowalski/skills | 293,200 | Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and durati... |
+| `animate-expo` | emilkowalski/skills | 239,200 | Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, h... |
+| `animation-performance` | emilkowalski/skills | 148,500 | Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an a... |
+| `animation-vocabulary` | emilkowalski/skills | 349,100 | Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term ("the bouncy thing when a popover opens" → Pop in; "the iOS rubber-band scroll" → Rubber-... |
+| `apple-design` | emilkowalski/skills | 373,900 | Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum an... |
+| `ask-emil` | emilkowalski/skills | 55,900 | Ask which skill or flow fits your situation. A router over the skills in this repo. |
+| `ask-sonner` | emilkowalski/skills | 241,200 | Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and ic... |
+| `better-accessibility` | jakubkrehel/skills | 47,000 | Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2. |
+| `better-colors` | jakubkrehel/skills | 50,500 | Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast. |
+| `better-interface` | jakubkrehel/skills | 47,200 | Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motion, and returns one ranked report. |
+| `better-layout` | jakubkrehel/skills | 48,600 | Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored. |
+| `better-motion` | jakubkrehel/skills | 8,100 | Decides what should animate and builds it, with exact values for duration, easing, scale and distance and recipes for enters, exits, icon swaps, shared layout animation and drag. |
+| `better-typography` | jakubkrehel/skills | 54,600 | Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation. |
+| `better-ui` | jakubkrehel/skills | 59,400 | Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states. |
+| `better-writing` | jakubkrehel/skills | 45,400 | Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next. |
+| `break` | jakubkrehel/skills | 27,400 | Renders a component you choose under every scenario that can reach it on a temporary page and stress tests it. |
+| `break-ui` | emilkowalski/skills | 175,500 | Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme number... |
+| `build-design` | jakubkrehel/skills | 17,300 | Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens and components. |
+| `choreograph` | emilkowalski/skills | 86,500 | Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of sepa... |
+| `create-verification-skill` | cursor/plugins | 8,300 | Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \"make a control skill for this repo\",... |
+| `deslop` | cursor/plugins | 14,000 | Remove AI-generated code slop and clean up code style |
+| `emil-design-eng` | emilkowalski/skills | 530,700 | Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI compone... |
+| `explain-interface` | jakubkrehel/skills | 27,900 | Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot. |
+| `find-animation-opportunities` | emilkowalski/skills | 319,800 | Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user ask... |
+| `fix-layout-shift` | emilkowalski/skills | 21,400 | Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shi... |
+| `gestures` | emilkowalski/skills | 75,900 | Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — dr... |
+| `grill-me` | mattpocock/skills | 1,700,000 | A relentless interview to sharpen a plan or design. |
+| `grilling` | mattpocock/skills | 1,300,000 | Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases. |
+| `impeccable` | pbakaus/impeccable | 125,000 | Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, comp... |
+| `improve-animations` | emilkowalski/skills | 339,900 | Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read... |
+| `interface-review` | jakubkrehel/skills | 33,600 | Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion. |
+| `interrupt-ui` | emilkowalski/skills | 7,000 | Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when tri... |
+| `learn-taste` | emilkowalski/skills | 65,600 | Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check. |
+| `migrate-oxlint-config` | cloudflare/oxlint-config | 917 | Migrate an existing JavaScript or TypeScript project to @cloudflare/oxlint-config with a passing baseline and one reviewable commit per rule. |
+| `mobile-native` | emilkowalski/skills | 195,700 | Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate "a website in a browser" from something that feels installed. Covers sticky hover states, tap highlight flashes, ... |
+| `pick-ui-library` | emilkowalski/skills | 291,800 | Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling. |
+| `prototype` | emilkowalski/skills | 279,500 | Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right. |
+| `remove-animations` | emilkowalski/skills | 98,100 | Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave beh... |
+| `review-animations` | emilkowalski/skills | 378,000 | Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned. |
+| `state-machine` | jakubkrehel/skills | 17,500 | Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can work on each state. |
+| `thermo-nuclear-code-quality-review` | cursor/plugins | 28,500 | Run an extremely strict maintainability review for abstraction quality, giant files, and spaghetti-condition growth. Use for a thermo-nuclear code quality review, thermonuclear review, deep code quali... |
+| `upskill` | jakubkrehel/skills | 6,900 | Studies a project and your past agent sessions on it, proposes the skills, hooks and automations that would have saved you the most time, then builds the ones you pick. |
+| `variant` | jakubkrehel/skills | 28,600 | Builds multiple variants of a component you're working on and helps you iterate and pick one. |
+| `viewport-audit` | jakubkrehel/skills | 1,300 | Audits your app at every width from phone to desktop, fixes what breaks or looks awkward and saves annotated before and after screenshots to your desktop. |
+| `write-swift` | emilkowalski/skills | 218,000 | How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (som... |

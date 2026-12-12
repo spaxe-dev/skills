@@ -8,6 +8,8 @@ Everything below was found, inspected, and rejected. "Rejected" means not instal
 The strongest design skill found. 24 commands, 50+ reference playbooks, a design vocabulary that genuinely raises output quality. **Rejected because its workflow depends on executing a self-contained binary** (`scripts/impeccable`, a Rust engine shipped/downloaded on first run) for context loading and screenshots. That is a downloaded binary with local execution rights, which this project's rules forbid installing unreviewed. Its instruction-only parts are partially represented in the installed set by `frontend-design`, `ui-craft`, `web-design-guidelines` and `design-critique-loop`.
 *If you want it anyway:* install it yourself, review `scripts/impeccable.cmd`, and read its `reference/craft-floor.md` first.
 
+**Status 12 Dec 2026: reinstated as `unslop/impeccable` at the owner's request.** The rejection above still describes the risk accurately; the skill and its launcher are vendored unmodified, so the engine download happens on first run exactly as before. Read `unslop/impeccable/scripts/impeccable` before invoking it, or delete `scripts/` and use the reference playbooks only.
+
 ### `shadcn-ui/ui` → `shadcn` — 180k installs, official
 Uses `!`npx shadcn@latest info --json`` dynamic shell directives, which execute at load time. `skills.sh` shows **Socket: FAIL** and **Snyk: warn**. The underlying CLI is fine, but a skill that runs commands as a side effect of being loaded is not something to install silently. Rejected; shadcn patterns are covered by `tailwind-design-system` and `ui-craft`.
 
@@ -42,7 +44,7 @@ Requires a Python document renderer plus `bin/resume-skill(.cmd)` wrappers and s
 | `redis` → `add-agent-memory`, `add-context-gateway`, `add-intent-router`, `add-lens`, `add-redis-iris`, `add-agent-playbooks` | Redis Iris product provisioning: they run `iris ... service create` commands against Redis Cloud. Vendor-specific, not general engineering. |
 | `trailofbits/skills` → `dwarf-expert`, `burpsuite-project-parser`, `yara-authoring`, `zeroize-audit`, `constant-time-analysis`, `c-review`, `rust-review`, smart-contract plugins | Excellent, but each needs a specialised target (binaries, Burp projects, Solidity, crypto code). Kept `differential-review` and `sharp-edges`, which apply to any web codebase. |
 | `anthropics/skills` → `docx`, `pdf`, `pptx`, `xlsx`, `slack-gif-creator`, `brand-guidelines`, `internal-comms`, `theme-factory` | Document/artefact skills outside the five requested domains. Installed upstream if you need them: `npx skills add anthropics/skills --skill docx`. |
-| `mattpocock/skills` → `caveman`, `grill-me`, `wizard`, `let-fate-decide`, `ask-matt`, `zoom-out` | Gimmick or personal-workflow skills. Fun, not production procedure. |
+| `mattpocock/skills` → `caveman`, `grill-me`, `wizard`, `let-fate-decide`, `ask-matt`, `zoom-out` | Gimmick or personal-workflow skills. Fun, not production procedure. **`grill-me` (+ its `grilling` engine) reinstated 12 Dec 2026 as `unslop/grill-me` and `unslop/grilling` at the owner's request** — the interview does catch design drift early. |
 | `gsap-plugins`, `gsap-utils`, `gsap-frameworks`; `threejs-geometry`, `threejs-textures`; `blender-cameras`, `blender-animation`, `blender-uv-texturing` | **Not** rejected for quality - excluded to keep the advertised description list near 3.5k tokens. All are available upstream and can be added with `robocopy` from a fresh clone. |
 
 ## Duplicates resolved inside the installed set

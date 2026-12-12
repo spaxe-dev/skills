@@ -1,6 +1,6 @@
 # skills
 
-A curated, security-reviewed library of **88 agent skills** for OpenCode, built for a 3D / frontend / backend / career workflow. Every skill was downloaded, read, scored and audited before it was installed — nothing here was added because a list said it was popular.
+A curated, security-reviewed library of **134 agent skills** for OpenCode, built for a 3D / frontend / backend / career workflow. Every skill was downloaded, read, scored and audited before it was installed — nothing here was added because a list said it was popular.
 
 ```
 3d/                    24   Three.js r186 · R3F · GLSL · GSAP (official) · Blender
@@ -8,6 +8,7 @@ frontend/              17   design direction · anti-slop UI · React/Next perf 
 backend/               21   MongoDB · Postgres · Redis (all official) · FastAPI · architecture · GraphQL
 resume-career/         10   ATS · bullets · metrics · tailoring · LinkedIn · portfolio · GitHub
 engineering-practices/ 16   TDD · review · debugging · git · CI/CD · ADRs · security · launch
+unslop/                46   de-slop diffs · thermo-nuclear review · interface + motion craft · design vocabulary
 ```
 
 Each skill is a directory with a `SKILL.md` (YAML front matter + instructions) and, where the upstream shipped them, its `references/`, `scripts/` and examples.
@@ -62,7 +63,7 @@ Measured on this library: **~9.2k tokens of descriptions per step** (~0.9% of a 
 }
 ```
 
-## The five chains (what this library is actually for)
+## The six chains (what this library is actually for)
 
 Skills are most useful **chained**. These are the sequences that matter; full detail in [docs/WORKFLOWS.md](docs/WORKFLOWS.md).
 
@@ -81,6 +82,9 @@ Skills are most useful **chained**. These are the sequences that matter; full de
 **5 · Get hired**
 `github-profile-showcase` → `portfolio-case-study-writer` → `resume-quantifier` → `resume-bullet-writer` → `tech-resume-optimizer` → `resume-tailor` + `resume-ats-optimizer` → `cover-letter-generator` → `linkedin-profile-optimizer`
 
+**6 · De-slop what the agent just built**
+`deslop` (diff hygiene) → `thermo-nuclear-code-quality-review` (structure) → `grill-me` (interrogate the plan) → `create-verification-skill` (prove it works) → `impeccable` or `better-interface` (visual craft) → `design-critique-loop` (score it) → `verification-before-completion` (gate)
+
 ## What was selected, and why
 
 Full catalogue with install counts: [docs/SKILLS.md](docs/SKILLS.md). Scoring and rejections: [docs/EVALUATION.md](docs/EVALUATION.md).
@@ -92,25 +96,28 @@ The selection rule was **authority first, adoption second, depth third**:
 - **Specialist packs with current versions**: CloudAI-X Three.js targets r186 / R3F 9.8 / drei 10.7 and ships a "Common Mistakes" section per skill — that currency is why it beat larger, older 3D packs.
 - **Career**: `dabydat/resume-builder-skill` (Harvard + r/EngineeringResumes references) plus Param Choudhary's 8 specialisers, each with a distinct job.
 - **Three authored workflow skills** fill gaps no upstream skill covered well: `product-visualization-pipeline`, `design-critique-loop`, `github-profile-showcase`.
+- **Anti-slop pack** (added 12 Dec 2026 from [The Coding Sloth's "Useful AI Skills That'll Clean Your Slop"](https://www.youtube.com/watch?v=e4fd9cG3N2Q)): `cursor/plugins` team kit, `cloudflare/oxlint-config`, Matt Pocock's `grill-me`/`grilling`, Jakub Krehel's `better-*` interface pack, Emil Kowalski's motion pack, and `pbakaus/impeccable` — kept together under `unslop/` because they are one workflow, not five separate domains.
 
 ## What was rejected
 
 12 notable rejections, with reasons in [docs/EVALUATION-REJECTED.md](docs/EVALUATION-REJECTED.md):
 
-- **`pbakaus/impeccable`** (444k installs, superb content) — its workflow requires executing a self-contained binary that is downloaded on first run. Rejected on the "no unreviewed binaries" rule.
+- **`pbakaus/impeccable`** (444k installs, superb content) — its workflow requires executing a self-contained binary that is downloaded on first run, which the "no unreviewed binaries" rule forbids. **Reversed on 12 Dec 2026 at the owner's request:** `impeccable` now ships in `unslop/` together with its launcher, which still downloads the engine on first run. Review `scripts/impeccable` before first use.
 - **`shadcn-ui/ui` `shadcn`** (180k installs, official) — Socket audit `FAIL`, Snyk `warn`; contains `` !`npx shadcn@latest info --json` `` shell directives.
 - **`SankaiAI/ats-optimized-resume-agent-skill`** — needs a Python renderer plus `install.ps1`/`install.sh`; would have required installing dependencies.
 - Plus: superseded 3D packs, persona-only role skills, vendor product-provisioning skills, book-summary frameworks, and gimmick skills.
+
+Two of the rejected "gimmick" candidates were also reinstated on 12 Dec 2026: `grill-me` (plus `grilling`, which does the actual interview) and the `cursor/plugins` review skills.
 
 ## Token cost
 
 | Situation | Measured cost |
 |---|---|
-| All 88 descriptions advertised, every model step | **~9.2k tokens** (prompt-cached after step 1) |
+| All 134 descriptions advertised, every model step | **~13k tokens** (prompt-cached after step 1) |
 | One skill body loaded | +1–4k tokens, once |
 | Skill + its `references/` | +3–15k tokens, on demand |
 
-88 skills with rich descriptions is the price of good auto-activation. Three levers, cheapest first:
+134 skills with rich descriptions is the price of good auto-activation. The 46-skill `unslop/` category accounts for ~3.4k of those tokens; if you only want the design half, keep `unslop/` and delete `3d/`. Three levers, cheapest first:
 
 **1 · Delete a category you don't use** — the largest single saving, and it removes dead weight rather than degrading trigger quality:
 
@@ -142,7 +149,7 @@ Do **not** trim descriptions of the skills you rely on for auto-activation (`ui-
 <category>/<skill-id>/SKILL.md     the skill
 <category>/<skill-id>/references/  optional depth, loaded on demand
 <category>/<skill-id>/scripts/     optional helpers (reviewed, never auto-run)
-docs/SKILLS.md                     full catalogue (88 rows)
+docs/SKILLS.md                     full catalogue (134 rows)
 docs/EVALUATION.md                 scorecard + per-category rankings
 docs/EVALUATION-REJECTED.md        rejected candidates and why
 docs/RESEARCH.md                   how the search was done, what was inspected

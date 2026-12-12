@@ -1,6 +1,6 @@
 # Workflows
 
-Five chains that turn 88 skills into a working system. Each chain is a sequence with gates - not a prompt to paste. Say the first line, and the skills load as the work reaches them.
+Six chains that turn 134 skills into a working system. Each chain is a sequence with gates - not a prompt to paste. Say the first line, and the skills load as the work reaches them.
 
 ---
 
@@ -128,6 +128,28 @@ github-profile-showcase      ← audit profile + pinned repos, README skeletons,
 **Consistency is the deliverable.** The same project must state the same numbers on GitHub, the resume and LinkedIn. `github-profile-showcase` ends with a checklist that compares all three, because diverging metrics are the fastest way to lose credibility in an interview.
 
 **Per application:** `resume-tailor` produces the tailored version and a change log; `resume-ats-optimizer` scores it against the posting. Keep versions in `applications/<company>/`.
+
+---
+
+## 6 → De-slop what the agent built
+
+**Say:** "This works but it reads like AI wrote it. Clean it up." or "Review this branch like a hostile staff engineer."
+
+```
+deslop                        → diff against main: stray comments, defensive noise, any-casts, nesting
+  → thermo-nuclear-code-quality-review  → structure: abstraction quality, giant files, code judo
+  → grill-me (loads grilling)  → interrogate the plan before rewriting anything
+  → create-verification-skill  → generate a project-local harness that drives the real app
+  → impeccable | better-interface       → interface audit across hierarchy, type, colour, motion
+  → better-ui / better-typography / better-colors / better-motion   → exact values per layer
+  → animate | review-animations | improve-animations                → motion with intent
+  → design-critique-loop       → score the screen, fix the zero rows
+  → verification-before-completion     → evidence, then merge
+```
+
+**Order matters:** `deslop` removes the noise so the structural review sees real code; `grill-me` runs before the rewrite so you do not polish the wrong design; verification runs last so every claim is reproducible.
+
+**Narrow cuts:** `@deslop` on a diff, `@thermo-nuclear-code-quality-review` on a branch, `@better-ui` or `@better-typography` on one screen, `@review-animations` on motion only. `impeccable` is the broadest of the design skills and the only one that runs a downloaded engine - see [EVALUATION-REJECTED.md](EVALUATION-REJECTED.md) before first use.
 
 ---
 

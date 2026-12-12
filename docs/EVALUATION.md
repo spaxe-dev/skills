@@ -2,6 +2,8 @@
 
 Scoring is reproduced by `scripts/score.mjs` from observable evidence, so it can be re-run after an upstream update.
 
+> The 46 skills in `unslop/` (added 12 Dec 2026) were not part of this scoring round; they are catalogued in [SKILLS.md](SKILLS.md) with install counts and provenance only.
+
 | Dimension | Weight | What earns a high score |
 |---|---|---|
 | Authority | 35% | Vendor maintains the skill for its own product (10) · named practitioner or research firm (9) · strong community pack (7.5–8.5) |

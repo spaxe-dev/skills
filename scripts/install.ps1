@@ -17,7 +17,7 @@ param(
 
 $ErrorActionPreference = "Stop"
 $repoRoot = Split-Path -Parent (Split-Path -Parent $MyInvocation.MyCommand.Path)
-$categories = @("3d", "frontend", "backend", "resume-career", "engineering-practices")
+$categories = @("3d", "frontend", "backend", "resume-career", "engineering-practices", "unslop")
 
 Write-Host "Source : $repoRoot"
 Write-Host "Target : $Target"

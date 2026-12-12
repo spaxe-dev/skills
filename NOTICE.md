@@ -28,6 +28,12 @@ Nothing here is relicensed. If an upstream licence is stricter than MIT, that sk
 | github.com/freshtechbro/claudedesignskills | `motion-framer` | MIT |
 | github.com/paramchoudhary/resumeskills | 8 resume/career skills | see upstream |
 | github.com/dabydat/resume-builder-skill | `resume-builder` | see upstream |
+| github.com/cursor/plugins | `deslop`, `thermo-nuclear-code-quality-review`, `create-verification-skill` | MIT (per plugin) |
+| github.com/cloudflare/oxlint-config | `migrate-oxlint-config` | Apache-2.0 |
+| github.com/mattpocock/skills | `grill-me`, `grilling` | MIT |
+| github.com/jakubkrehel/skills | 17 interface skills (`better-*`, `interface-review`, `break`, `variant`, …) | MIT |
+| github.com/emilkowalski/skills | 22 interface and motion skills (`animate`, `review-animations`, `apple-design`, …) | MIT |
+| github.com/pbakaus/impeccable | `impeccable` (+ `reference/`, `scripts/`) | Apache-2.0 |
 
 ## Original work in this repository
 
@@ -46,5 +52,8 @@ To make foreign skills behave correctly under OpenCode's discovery model, the fo
 2. Rewrote 20 descriptions that were too short to trigger reliably (e.g. `resume-tailor` was 73 characters). Instruction bodies were not touched.
 3. Repaired one broken upstream link in `ui-craft` (`../../examples/animation-storyboard.md` → `examples/animation-storyboard.md`, with the example file copied in).
 4. Dropped demo applications and test suites that shipped inside two skills (`motion-framer`, `ui-ux-pro-max`) to keep the install lean.
+5. `unslop/` additions (12 Dec 2026): removed `allowed-tools` from `impeccable`, rewrote its hard-coded `.opencode/skills/impeccable/` paths to `<skill-base-dir>/` so the skill works from any install location, copied the `claude-code.md` adapter into `create-verification-skill/reference/` (its upstream link pointed outside the skill), and repaired one upstream `U+FFFD` in `break-ui`. No instruction bodies were otherwise edited.
+
+`unslop/impeccable` is included at the owner's request even though the library's own rule rejected it for shipping a launcher that downloads a Rust engine on first run (see `docs/EVALUATION-REJECTED.md`). Its `scripts/` directory is vendored unmodified; review `scripts/impeccable` (`scripts/impeccable.cmd` on Windows) before first use, or delete `scripts/` and use the skill for its `reference/` playbooks only.
 
 If you re-pull upstream, expect to re-apply these. `scripts/verify.ps1` catches broken links and missing descriptions after an update.
