@@ -1,6 +1,6 @@
 # skills
 
-A curated, security-reviewed library of **134 agent skills** for OpenCode, built for a 3D / frontend / backend / career workflow. Every skill was downloaded, read, scored and audited before it was installed — nothing here was added because a list said it was popular.
+A curated, security-reviewed library of **134 agent skills** for OpenCode, plus **59 upstream pstack workflows** for engineering practice. The curated collection was downloaded, read, scored and audited before installation. The pstack pack is retained as an upstream collection at the owner's request.
 
 ```
 3d/                    24   Three.js r186 · R3F · GLSL · GSAP (official) · Blender
@@ -9,6 +9,7 @@ backend/               21   MongoDB · Postgres · Redis (all official) · FastA
 resume-career/         10   ATS · bullets · metrics · tailoring · LinkedIn · portfolio · GitHub
 engineering-practices/ 16   TDD · review · debugging · git · CI/CD · ADRs · security · launch
 unslop/                46   de-slop diffs · thermo-nuclear review · interface + motion craft · design vocabulary
+pstack/                 59   engineering principles and rigorous task workflows from pstack
 ```
 
 Each skill is a directory with a `SKILL.md` (YAML front matter + instructions) and, where the upstream shipped them, its `references/`, `scripts/` and examples.
@@ -97,6 +98,7 @@ The selection rule was **authority first, adoption second, depth third**:
 - **Career**: `dabydat/resume-builder-skill` (Harvard + r/EngineeringResumes references) plus Param Choudhary's 8 specialisers, each with a distinct job.
 - **Three authored workflow skills** fill gaps no upstream skill covered well: `product-visualization-pipeline`, `design-critique-loop`, `github-profile-showcase`.
 - **Anti-slop pack** (added 12 Dec 2026 from [The Coding Sloth's "Useful AI Skills That'll Clean Your Slop"](https://www.youtube.com/watch?v=e4fd9cG3N2Q)): `cursor/plugins` team kit, `cloudflare/oxlint-config`, Matt Pocock's `grill-me`/`grilling`, Jakub Krehel's `better-*` interface pack, Emil Kowalski's motion pack, and `pbakaus/impeccable` — kept together under `unslop/` because they are one workflow, not five separate domains.
+- **Pstack engineering pack** (added 12 Dec 2026 from [backnotprop/pstack](https://github.com/backnotprop/pstack)): 59 portable workflows and principles; the pack retains its upstream MIT license.
 
 ## What was rejected
 
@@ -113,11 +115,11 @@ Two of the rejected "gimmick" candidates were also reinstated on 12 Dec 2026: `g
 
 | Situation | Measured cost |
 |---|---|
-| All 134 descriptions advertised, every model step | **~13k tokens** (prompt-cached after step 1) |
+| Original 134-skill collection advertised, every model step | **~13k tokens** (prompt-cached after step 1) |
 | One skill body loaded | +1–4k tokens, once |
 | Skill + its `references/` | +3–15k tokens, on demand |
 
-134 skills with rich descriptions is the price of good auto-activation. The 46-skill `unslop/` category accounts for ~3.4k of those tokens; if you only want the design half, keep `unslop/` and delete `3d/`. Three levers, cheapest first:
+The original 134 skills with rich descriptions are the price of good auto-activation; the pstack pack adds more descriptions. The 46-skill `unslop/` category accounts for ~3.4k of those tokens; if you only want the design half, keep `unslop/` and delete `3d/`. Three levers, cheapest first:
 
 **1 · Delete a category you don't use** — the largest single saving, and it removes dead weight rather than degrading trigger quality:
 
@@ -149,7 +151,7 @@ Do **not** trim descriptions of the skills you rely on for auto-activation (`ui-
 <category>/<skill-id>/SKILL.md     the skill
 <category>/<skill-id>/references/  optional depth, loaded on demand
 <category>/<skill-id>/scripts/     optional helpers (reviewed, never auto-run)
-docs/SKILLS.md                     full catalogue (134 rows)
+docs/SKILLS.md                     full catalogue (134 curated + 59 pstack rows)
 docs/EVALUATION.md                 scorecard + per-category rankings
 docs/EVALUATION-REJECTED.md        rejected candidates and why
 docs/RESEARCH.md                   how the search was done, what was inspected

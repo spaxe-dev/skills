@@ -57,3 +57,5 @@ To make foreign skills behave correctly under OpenCode's discovery model, the fo
 `unslop/impeccable` is included at the owner's request even though the library's own rule rejected it for shipping a launcher that downloads a Rust engine on first run (see `docs/EVALUATION-REJECTED.md`). Its `scripts/` directory is vendored unmodified; review `scripts/impeccable` (`scripts/impeccable.cmd` on Windows) before first use, or delete `scripts/` and use the skill for its `reference/` playbooks only.
 
 If you re-pull upstream, expect to re-apply these. `scripts/verify.ps1` catches broken links and missing descriptions after an update.
+
+| github.com/backnotprop/pstack | 59 portable pstack engineering skills; the existing `create-verification-skill` entry is shared | MIT (see `pstack/LICENSE`) |
