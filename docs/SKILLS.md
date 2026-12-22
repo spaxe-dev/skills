@@ -119,7 +119,7 @@
 
 | ID | Source | Installs | What it does |
 |---|---|---|---|
-| `bw-swap-editing` | *authored* (22 Dec 2026) | - | Cut real archive footage into a B&W FX film (block timeline, Skia type/HUD tags, film finish) and render look variants from one immutable frame-exact timeline: Ferrari-red type, full colour, colour inside one block. Covers beat/A-V sync, room-filtered background commentary with no ducking, 720p previews, 1080p single-pass delivery, chunks-vs-single-pass, swap alignment/chroma audits, master QC. Includes `references/` (first principles, engine components, timeline and sync, audio, rendering and delivery, a 174-item Dos and Don'ts catalogue, SEVEN. case study) and three tested scripts (`verify_master.py`, `audit_swap.py`, `make_assets.py`). |
+| `bw-swap-editing` | *authored* (22 Dec 2026) | - | Cut real archive footage into a B&W FX film (block timeline, Skia type/HUD tags, film finish) and render look variants from one immutable frame-exact timeline: accent-ink type, full colour, colour inside one block. General, subject-independent method: beat/A-V sync, room-filtered background commentary with no ducking, preview-size policy, single-pass delivery, chunks-vs-single-pass, swap alignment/chroma audits, master QC. `references/` (first principles, engine components, timeline and sync, audio, rendering and delivery, a 175-item Dos and Don'ts catalogue) is general; `case-study-seven.md` is a separate worked-example appendix. Three tested scripts: `verify_master.py`, `audit_swap.py`, `make_assets.py`. |
 
 ## Anti-Slop (`unslop/`)
 

@@ -9,16 +9,19 @@ Answers the three questions that "it looks fine" cannot:
      stay neutral black (no colour bleeding into the bars)?
 
 Usage
-  python audit_swap.py VARIANT.mp4 REFERENCE.mp4 --changed 525-541 --chroma 510-556 \
+  python audit_swap.py VARIANT.mp4 REFERENCE.mp4 --changed 525-541 --chroma 518-546 \
       --json work/audit.json
   python audit_swap.py preview_720p.mp4 master_1080p.mp4 --changed 525-541 --skip-search
 
-  --changed   inclusive frame range(s) the variant is SUPPOSED to differ in, e.g. 525-541 or 525-541,900-905
+  --changed   inclusive frame range(s) the variant is SUPPOSED to differ in, e.g. 525-541 or 100-116,900-905
               (default: none -> every frame must match)
-  --chroma    inclusive frame range to print perceptual colour stats for (use changed range +- neighbours)
+  --chroma    inclusive frame range(s) to print colour/bars stats for (use changed range +- neighbours)
+  --bar-frac  top/bottom letterbox bar height as a fraction of frame height (default 138/1080 = 2.39:1 in 16:9)
   --search    +-N frame window for the best-match shift search (default 25)
   --skip-search  skip the shift search (faster; still does shift-0 diff + chroma)
 
+Colour stats are normalised to the frame: picture area = inside the letterbox band, right 47 % of the width;
+bars = plain rows near the top/bottom edges; left region = dial/type side. Thresholds are scale-free.
 Exit 0 = no unexpected shift, no unexpected frame diffs, bars neutral on the chroma range.
 Requires: opencv-python (cv2), numpy.  ffmpeg/ffprobe not needed.
 """
@@ -80,6 +83,7 @@ def main() -> int:
     ap.add_argument("--skip-search", action="store_true")
     ap.add_argument("--max-diff", type=float, default=4.0, help="max mean |diff| on unchanged frames (0-255 thumbs)")
     ap.add_argument("--max-bar-spread", type=float, default=3.0, help="max mean channel spread on plain bar rows")
+    ap.add_argument("--bar-frac", type=float, default=138.0 / 1080.0, help="top/bottom letterbox bar height / frame height")
     ap.add_argument("--json", type=Path, default=None)
     a = ap.parse_args()
 
@@ -101,13 +105,14 @@ def main() -> int:
         if in_ranges(n, chroma_r):
             h, w = f.shape[:2]
             rgb = f[:, :, ::-1].astype(np.int16)
-            bar = int(round(h * 138 / 1080))                    # 2.39:1 band bars for a 16:9 frame
-            pic = rgb[int(h * 200 / 1080):int(h * 880 / 1080), int(w * 1000 / 1920):int(w * 1900 / 1920)]
+            bar = int(round(h * a.bar_frac))                     # letterbox band height
+            y0, y1 = bar + int(round(h * 0.055)), h - bar - int(round(h * 0.055))
+            pic = rgb[y0:y1, int(round(w * 0.52)):int(round(w * 0.99))]
             sp = pic.max(2) - pic.min(2)
-            top_plain = rgb[0:max(1, int(h * 55 / 1080))]
-            bot_plain = rgb[int(h * 1025 / 1080):h]
+            top_plain = rgb[0:max(1, int(h * 0.05))]
+            bot_plain = rgb[int(round(h * 0.95)):h]
             bars = np.concatenate([top_plain.reshape(-1, 3), bot_plain.reshape(-1, 3)], axis=0)
-            left = rgb[int(h * 300 / 1080):int(h * 800 / 1080), int(w * 30 / 1920):int(w * 700 / 1920)]
+            left = rgb[int(round(h * 0.28)):int(round(h * 0.74)), int(round(w * 0.015)):int(round(w * 0.365))]
             chroma[n] = {
                 "pic_chroma": round(float(sp.mean()), 2),
                 "pic_frac_gt25": round(float((sp > 25).mean() * 100), 1),

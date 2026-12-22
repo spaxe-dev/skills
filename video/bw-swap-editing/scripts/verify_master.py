@@ -2,18 +2,21 @@
 """Verify a rendered delivery master from the decoded file (stdlib + ffmpeg/ffprobe only).
 
 Checks
-  1. container atoms: ftyp/moov/mdat order (faststart), mdat size consistency
-  2. video stream: h264 High, yuv420p, bt709/tv, 30/1 CFR, expected size, frame count, duration
-  3. audio stream: aac LC, 48 kHz stereo, expected duration
+  1. container atoms: index atom (moov) before media data (mdat) = faststart; atoms tile the file
+  2. video stream: codec/profile/pixel format/dimensions/colour tags (defaults: h264 High, yuv420p, bt709/tv),
+     constant frame rate at --fps, expected frame count and duration
+  3. audio stream: AAC 48 kHz stereo
   4. full decode with -xerror (no corrupt packets / frames)
   5. packet cadence: every PTS delta == 1/fps (no gaps, no duplicates)
-  6. decoded-audio MD5 (use it to prove "same audio" across masters)
+  6. decoded-audio MD5 (prove "same audio" across every master sharing a mix)
   7. EBU R128: integrated LUFS, LRA, true peak (ffmpeg ebur128=peak=true)
 
-Usage
-  python verify_master.py out/master.mp4 --frames 1026 --seconds 34.2 --size 1920x1080 \
-      --audio-md5 95b45d7c3cad5d0b87094502f8d89792 --lufs -14.0 --lra 5.6 --tp -1.8
+Usage (FLAGS below are optional; only pass the ones you want enforced)
+  python verify_master.py out/master.mp4 --frames FLAGS --seconds FLAGS --size WxH \
+      --audio-md5 <32-hex> --lufs -14.0 --lra 5.6 --tp -1.8 --json work/verify.json
   python verify_master.py out/master.mp4 --json work/verify.json
+  python verify_master.py out/master.mp4 --fps 24 --codec hevc --profile Main --pix-fmt yuv420p10le \
+      --size 3840x2160 --skip-colour-check --tp -1.0
 
 Exit code 0 = every check passed, 1 = at least one failure. No third-party Python packages.
 """
@@ -109,6 +112,7 @@ def main() -> int:
     ap.add_argument("--lra", type=float, default=None, help="expected LRA (tolerance 0.5)")
     ap.add_argument("--tp", type=float, default=-1.0, help="minimum allowed true peak ceiling: true peak must be <= this")
     ap.add_argument("--max-cadence-dev", type=float, default=0.005, help="max |delta - 1/fps| seconds")
+    ap.add_argument("--skip-colour-check", action="store_true", help="do not require bt709/tv tags")
     ap.add_argument("--json", type=Path, default=None)
     a = ap.parse_args()
 
@@ -145,10 +149,11 @@ def main() -> int:
     if a.size:
         ew, eh = (int(x) for x in a.size.lower().split("x"))
         check("dimensions", v.get("width") == ew and v.get("height") == eh, f"{v.get('width')}x{v.get('height')} (want {a.size})")
-    check("colour tags bt709/tv",
-          v.get("color_space") == "bt709" and v.get("color_transfer") == "bt709"
-          and v.get("color_primaries") == "bt709" and v.get("color_range") == "tv",
-          f"{v.get('color_space')}/{v.get('color_transfer')}/{v.get('color_primaries')}/{v.get('color_range')}")
+    if not a.skip_colour_check:
+        check("colour tags bt709/tv",
+              v.get("color_space") == "bt709" and v.get("color_transfer") == "bt709"
+              and v.get("color_primaries") == "bt709" and v.get("color_range") == "tv",
+              f"{v.get('color_space')}/{v.get('color_transfer')}/{v.get('color_primaries')}/{v.get('color_range')}")
     fr = v.get("r_frame_rate") or "0/1"
     ar = v.get("avg_frame_rate") or "0/1"
 

@@ -159,9 +159,9 @@ deslop                        → diff against main: stray comments, defensive n
 
 ```
 source-anything (separate repo)  ← credited real footage: research, verify, download, CREDITS.md
-  → bw-swap-editing              ← the conductor: clip bank → 42-block timeline → engine (blocks, grade,
+  → bw-swap-editing              ← the conductor: clip bank → beat-timed block timeline → engine (blocks, grade,
                                     Skia type canvas, finish) → audio (untouched song, sparse SFX, room-filtered
-                                    commentary) → 720p preview → approval → single-pass 1080p master
+                                    commentary) → preview at the requested size → approval → single-pass master
   → bw-swap-editing/scripts      ← verify_master.py (atoms/codec/CFR/decode/MD5/EBU R128)
                                     audit_swap.py (shift-0 alignment, change scope, chroma/bars)
                                     make_assets.py (poster + labelled contact sheet)
@@ -172,11 +172,11 @@ source-anything (separate repo)  ← credited real footage: research, verify, do
 
 | Gate | Pass condition |
 |---|---|
-| Timeline | contiguous blocks, sum == 1026 frames, cuts within ±2 frames of the beat grid |
-| Preview | 720p only (1280×720); strip + numbers; reviewer approval before any 1080p master |
-| Sync | A/V offset 0.0 ms, 1026 frames at 30/1 CFR, decoded-audio MD5 identical across masters |
-| Loudness | −14.0 LUFS / LRA ≈ 5–6 / true peak ≤ −1.0 dBTP on the delivered AAC |
-| Swap | non-swapped frames shift 0 vs reference master; swapped frames show the intended change (chroma 27–108 vs 0.5–3.7; bars neutral) |
+| Timeline | contiguous blocks, sum == TOTAL frames, cuts within ±2 frames of the beat grid |
+| Preview | the size the reviewer asked for (e.g. 720p only); strip + numbers; approval before any full-size master |
+| Sync | A/V offset 0.0 ms, frames at FPS/1 CFR, decoded-audio MD5 identical across masters |
+| Loudness | −14.0 LUFS / LRA ≈ 5–6 / true peak ≤ −1.0 dBTP on the delivered AAC (or the brief's target) |
+| Swap | non-swapped frames shift 0 vs reference master; swapped frames show the intended change (e.g. chroma 27–108 vs 0.5–3.7; bars neutral) |
 | Delivery | a broken local player never changes the codec; masters approved earlier stay byte-identical |
 
 **Single-topic requests:** use `bw-swap-editing` references directly (`engine-components.md` for the renderer, `timeline-and-sync.md` for drift/sync bugs, `audio-craft.md` for commentary drops, `rendering-and-delivery.md` for encode/QC).

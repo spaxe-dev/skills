@@ -1,7 +1,8 @@
 # First principles — what makes an archive edit land
 
-This file is the taste and reasoning layer under [../SKILL.md](../SKILL.md). The engine can render anything;
-these principles decide what is worth rendering.
+The taste and reasoning layer under [../SKILL.md](../SKILL.md). The engine can render anything; these principles
+decide what is worth rendering. All concrete numbers/quotes from the worked example are in
+[case-study-seven.md](case-study-seven.md).
 
 ---
 
@@ -9,19 +10,18 @@ these principles decide what is worth rendering.
 
 An archive edit earns its length by saying one thing about its subject and proving it with real moments.
 
-- **One thesis, stated by structure.** SEVEN. argues a career in seven titles: *Origin (the kid, 2007–2008) →
-  Silver Era (six titles with one team, 2014–2020) → Red Chapter (2025–2026, a new team in red) → Still chasing.*
-  The chapter cards (`SILVER ERA`, `SIX TITLES. ONE TEAM.`, `THE RED CHAPTER`, `STILL CHASING.`) are the argument's
-  joints; the footage is the evidence.
-- **A list is a spine.** Counting structure gives rhythm and a promise of completeness: seven crowns, one count-up
-  (100→106), 34 records. The viewer feels progress even when moments are reordered.
+- **One thesis, stated by structure.** Pick a claim the footage can prove, break it into 2–4 chapters, and let
+  chapter cards name the turns. Worked example: a career in seven titles as *Origin → Silver Era → Red Chapter →
+  Still chasing*.
+- **A list is a spine.** Counting structures give rhythm and a promise of completeness: seven crowns, one
+  count-up, a catalogue of records. The viewer feels progress even when moments are reordered.
 - **Every block answers "why is this here?"** A celebration gesture plays out; a number lands; a place/date tag
-  anchors it; a memory returns. If a block only repeats the previous one, it is cut or replaced.
-- **Land on the hits.** The 2× `SIX TITLES. ONE TEAM.` card halves into a bar; the orbit is cut off mid-spin by
-  the clap; `THE RED CHAPTER` lands on the 18.63 s drop; the giant `SEVEN.` hits at 31.53 s with the line
-  "seven-time" over it. Big visual events sit on musical events.
-- **Return, transformed.** The 2020 arms-up throw appears as cold-open beat, hero hold, ghost under the card,
-  and CROWN 07. A returning image gains meaning each time. Do not loop it passively.
+  anchors it; a memory returns. If a block only repeats the previous one, cut or replace it.
+- **Land on the hits.** Put big visual events on musical events: the count-up hits on the drop, the accelerated
+  card ends before a fill, a list is cut off mid-motion by a clap, the giant title slams with the vocal phrase or
+  main hit.
+- **Return, transformed.** A recurring image (a gesture, a helmet, a wall) gains meaning each time it returns
+  with a different treatment. Do not loop it passively.
 
 **Test:** mute the music and describe each block in one sentence. If two sentences are the same, cut one.
 
@@ -29,227 +29,209 @@ An archive edit earns its length by saying one thing about its subject and provi
 
 ## 2. One timeline, many looks (the swap model)
 
-The single most reusable idea in this project: **separate the cut from the look**.
+The most reusable idea in this style: **separate the cut from the look**.
 
-- The timeline (block table, cut points, copy, keyframes of motion, audio cues) is canonical and shared.
-- A look is a render of that timeline: B&W, Ferrari-red type, full colour, colour in one block, red type + colour
-  orbit. Every look is judged on how it changes emphasis, not on having a different edit.
+- The timeline (block table, cut points, copy, motion keyframes, audio cues) is canonical and shared.
+- A look is a render of that timeline: B&W, accent-ink type, full colour, colour in one block, ink + colour
+  block. Every look is judged on how it shifts emphasis, not on being a different edit.
 - Because the timeline is canonical, a variant can be verified mechanically: every frame outside the swapped
   range must equal the reference (shift 0). That is what makes a variant trustworthy.
-- The first look built is B&W. It is the hardest to fake — no colour to hide behind — and it exposes weak
-  composition, weak type and weak footage immediately. Colour, red type and colour accents are then control
-  knobs on a proven cut.
+- Build B&W first. It is the hardest to fake — no colour to hide behind — and exposes weak composition, weak
+  type and weak footage immediately. Colour, ink colour and colour accents are then control knobs on a proven cut.
 
 ---
 
 ## 3. Footage: real, credited, chosen for gesture
 
-- **Real archive only.** Every picture comes from a real broadcast/highlight upload; credits list source URLs,
-  clip names, channels and rights notes. The edit is a fan work, not a clearance: say so in credits.
+- **Real archive only.** Every picture comes from a credited real source; record URL, channel, licence/rights
+  status and clip names. A fan edit is not a clearance — say so in credits.
 - **Extract for the gesture, not the highlight.** Choose source windows where the action completes (arms finish
-  rising, the fist reaches the top, the pass completes). A 0.6 s archive moment cut before the gesture finishes
-  reads as a glitch. `ext_clips.py` uses longer windows and slow-motion (`setpts`) exactly for this.
-- **Match era to meaning.** A record has no single "day" — use a related moment from the right era; for the real
-  milestones (first title 2008, seventh 2020, first Ferrari win 2026) use the exact day, and tag it with place and
-  date.
-- **Coverage across eras.** Mix close-ups (face, helmet, visor, fists), wide celebrations (arms-out throws,
-  podium, parc fermé), machines (onboards, front/side cars, aerials) and crowd/human exterior shots. A film built
-  only of faces loses scale; only of cars loses the person.
-- **Clips are 1080p30.** 50 fps sources are resampled to 30 (motion interpolation only when the effective source
-  rate would drop below 27.5 fps after a speed ramp). Frame counts are verified after extraction (`got >= want`).
-  Each clip gets a short mnemonic name (`x20_hold`, `x24_spray`, `x22_tgh`, `0350_20_helmet_dusk`) so blocks read
-  like a script.
-- **Aspect and crop.** Source 16:9; clips are zoom-cropped on the subject (zoom 1.14–1.54) and scaled to 1920×1080,
-  then the engine crops to the 2.39:1 band (`BAR=138`) or warps them for diptychs/splits.
+  rising, the fist reaches the top, the pass completes). An archive moment cut before the gesture finishes reads
+  as a glitch. Use longer windows and slow motion rather than cutting short.
+- **Match era to meaning.** For abstract claims (statistics, streaks, records) use a related moment from the right
+  era; for real milestones (a first title, a final win) use the exact day and tag it with place and date.
+- **Coverage across eras and scales.** Mix close-ups (face, helmet, fists), wide celebrations, machinery
+  (onboards, cars, aerials) and crowd/human exterior shots. A film of only faces loses scale; only machines loses
+  the person.
+- **Standardise clips at ingest.** Project fps (default 30) and resolution (default 1920×1080), constant frame
+  rate, verified frame count. Slow-motion via time-stretch (`setpts`); motion interpolation only where the
+  effective source rate would drop below ≈ 27.5 fps.
+- **Name clips mnemonically** (`x24_spray`-style helper names or plain words like `winner-embrace`); blocks refer
+  to clips by name so the edit reads like a script.
+- **Frame the subject.** Crop/zoom to the subject on even pixel dimensions, scale with a good filter, then let the
+  engine crop/warp into the active band or split panels.
 
 ---
 
 ## 4. The B&W look: silver-gelatin, not desaturated video
 
-Why black and white wins for a career portrait:
+Why black and white wins for a career portrait or any mixed-era archive:
 
-- **It unifies eras.** 2008 broadcast SD, 2014 night races, 2020 onboard, 2026 4K highlights all have different
-  cameras, colour science and compression. In monochrome with shared grain, halation and weave they read as one
-  archive.
-- **Type owns the frame.** White (or red) type over monochrome does not fight red suits, yellow helmets, green
-  kerbs and sponsor boards. Over colour it competes.
-- **It carries "hall of fame" weight.** Monochrome signals archive, monument, memory; the 2026 red era still
-  reads through imagery and the chapter card.
+- **It unifies eras.** SD broadcast, night races, 2020s onboard cameras and 4K highlights have different colour
+  science and compression. In monochrome with shared grain, halation and weave they read as one archive.
+- **Type owns the frame.** White or ink-coloured type over monochrome does not fight liveries, helmets, grass and
+  sponsor boards the way type over colour does.
+- **It carries archive/monument weight.** Monochrome signals memory and record; a bright new era still reads
+  through imagery and chapter cards.
 
-The grade in `bw_fx.py` (`grade()`), tuned by eye and then left alone:
+A grade recipe that held up (tune, don't worship):
 
-1. luma mix `0.26R + 0.58G + 0.16B` (more red than Rec.601 → silver-friendly skin and reds);
-2. levels: clip at 0.032, white at 0.952;
-3. gamma `1/1.045`;
-4. smoothstep `s = x²(3−2x)`, then `0.70·s + 0.30·x` (contrast without crushing);
-5. clarity: unsharp `0.42 × (out − blur σ1.1)`;
-6. highlight shoulder: above 226 compress to 0.56 slope.
+1. luma mix slightly red-weighted (e.g. `0.26R + 0.58G + 0.16B`) for silver-friendly skin and reds;
+2. clip black point and white point (e.g. 0.032–0.952) to use the full scale;
+3. mild gamma;
+4. smoothstep contrast mixed with the linear signal (e.g. 70/30) for contrast without crushing;
+5. clarity/unsharp (σ ≈ 1.1 px) at low strength;
+6. highlight shoulder (compress above ≈ 226 with slope ≈ 0.56).
 
-Then **finish** (`finish()`): highlight bloom (threshold 188, two ¼-res gaussians σ2.2/σ9.0, amplitudes 15/30),
-vignette 0.30, gate weave (sub-pixel drift + scale breathing), luminance flicker (≈ ±2.5 %), two-layer 35 mm grain
-(6.9·grain·(0.62+0.50·(1−lum)) + 1.35·grain second layer), rare dust and scratches (13 % chance/frame of a thin
-vertical scratch; 0–3 specks). Bars are `BLACK = 4.0` (never 0) so grain and halation reach them like film.
+Then **finish** every frame — footage and cards alike: highlight bloom (threshold ≈ 188, two low-res Gaussian
+radii), vignette, gate weave (sub-pixel drift + slight scale breathing), luminance flicker (≈ ±2.5 %), two-layer
+35 mm grain, rare dust and faint scratches. Bars use near-black (`4/255`) rather than 0 so grain and halation live
+in them like film.
 
-**Geometry:** 1920×1080, `BAR = 138` → active band y 138–942, 804 px tall = 2.388:1. The bars carry the HUD chrome:
-top-left `SEVEN. / A LEWIS HAMILTON FILM`, top-right chapter name, bottom-centre career line
-`7× WORLD CHAMPION · 106 WINS · 105 POLES · 209 PODIUMS`, corner plus marks.
+Geometry: letterbox band inside 16:9 is the default presentation; the bars carry chrome (film line, chapter, footer,
+registration marks). It is a house default, not a requirement — any consistent band works.
 
 ---
 
 ## 5. The colour look: a grade, not a LUT
 
-When the film is rendered in colour (`color_fx.py`), the footage must still feel like one film:
+If the film is rendered in colour, it must still feel like one film:
 
-- hue-preserving luminance S-curve (levels 0.022–0.972, gamma 0.96, smoothstep mixed 0.56/0.44, ratio applied to RGB);
-- saturation **×1.24** around Rec.709 luma;
-- split tone: warm highlights (+0.030 R, +0.008 G, −0.024 B), cool shadows (−0.010, +0.004, +0.026 B);
-- clarity `0.30 × (out − blur)`, highlight shoulder above 232 ×0.56;
-- per-channel halation/bloom; warm-white lens streaks and sweeps (`LIGHT_TINT = (1.0, 0.965, 0.905)`);
-- monochrome grain shared across channels (not per-channel RGB noise — that reads as video noise).
+- hue-preserving luminance S-curve; saturation lift around Rec.709 luma (≈ ×1.2); split tone (warm highlights,
+  cool shadows); mild clarity; highlight shoulder;
+- per-channel halation/bloom; warm-white lens streaks and sweeps;
+- monochrome grain shared across channels (never per-channel RGB noise — that reads as video noise);
+- the same weave, flicker, dust and vignette as the B&W master.
 
-**Where colour wins (SEVEN. viewer's verdict):** the Red Chapter (Ferrari red, yellow helmet, Barcelona podium),
-the 2022 Silverstone overtake (Red Bull navy / Ferrari red / Mercedes teal mid-pass), the Union Jack at
-Silverstone, 2014 Abu Dhabi night lights. **Where B&W wins:** everything else — coherence, type legibility,
-monument weight. The colour master stays an alternate; B&W is the primary.
+**Where colour wins:** scenes where the colour *is* the subject — a team's red era, liveries of different teams in
+an overtake, national flags, night lighting. **Where B&W wins:** everything else — coherence, legibility, weight.
+Offer the comparison and let the reviewer decide which is primary.
 
-**Colour is a punctuation mark in swaps.** Putting colour into *one* block of a B&W film (the orbit) makes it a
-flash-card interlude: colour arrives as an event, hits hard, and leaves. Rules:
-- every frame in the block must read unmistakably in colour (picture chroma ≥ ~27; choose clips for saturation);
-- the letterbox bars stay black; the type stays the variant's colour (red or white) on top;
-- the block ends on a cut, not a fade; the film returns to B&W immediately after.
+**Colour as punctuation inside a B&W film.** Restricting colour to *one* block makes it a flash-card interlude:
+arrives as an event, hits hard, leaves on a cut. Rules: every frame in the block must read unmistakably in
+colour (choose clips for saturation); letterbox bars stay black; type stays the variant's ink on top; the film
+returns to B&W immediately after.
 
 ---
 
 ## 6. Typography: a system, not decoration
 
-Two families do all the work: **Anton** (display: titles, numerals, big kinetic words) and **Barlow Condensed**
-(SemiBold for labels/kickers/meta, Black for dial rows and tag lines). Everything is uppercase, tightly tracked,
-Optically aligned to a grid: 96 px / 104 px side margins, chrome at y 84 and y 1018, HUD lower-third baseline ≈ y 896.
+Pick two families and stay with them: one condensed heavy display face for titles/numerals/kinetic words, one
+condensed grotesque in two weights for labels, caps and meta. Everything is uppercase, tightly tracked, aligned to
+a grid (side margins, bar baselines, lower-third baselines).
 
 **Hierarchy (one job per element):**
-- **Display** (Anton 100–250 px, rare): the title `SEVEN.`, chapter words (`SILVER ERA`, `THE RED CHAPTER`), the
-  giant kinetic line (`ONE TEAM.` 128 px on top, `THROUGH GOES` / `HAMILTON!`, `STILL CHASING.`), count-ups.
-- **Title/caption** (Anton 54–72 px or Barlow Black 42–60 px): the HUD title line — `7× WORLD CHAMPION`,
-  `FIRST WIN IN RED.`, `TITLES IN THREE DECADES`.
-- **Labels/meta** (Barlow 23–34 px, tracking 0.12–0.28, alpha 0.5–0.9): kickers (`01 / ORIGIN`, `CAREER RECORDS /
-  2008 — 2026`), dates, locations, sublines, dial meta, plus marks.
+- **Display** — rare, big: the film title, chapter words, a giant kinetic line, count-ups.
+- **Title/caption** — one per footage block: the HUD headline plus a smaller location/date/subline.
+- **Labels/meta** — small, tracked, softer: kickers, chapter markers, meta on list rows, plus marks.
 
-**Rules that held up:**
-- **One idea per block.** A card says one thing; a footage block carries one HUD (title + subline) and at most one
-  big kinetic word. If the copy explains the edit, delete it.
-- **Copy is factual and verified.** Numbers and dates come from sources checked at the time (Wikipedia records
-  page, official race results); every claim on screen is positive and real — no invented milestones, no waits or
-  droughts dressed up as records. Write the facts list in the README with the check date.
-- **No self-labels.** Never put `B&W FX CUT`, `34.2 SEC`, codec, runtime, version or "archive cut" on screen. The
-  only meta text allowed is in-universe: `A LEWIS HAMILTON FILM / 2026`.
-- **Type lands with motion.** Words enter with ease-out presence (`P(l, st, dur) = 1−e^(−(l−st+1)/dur)`), often
-  with a small slide/scale-from-1.12 and a 1–3 frame alpha ramp; not with bouncy or elastic easing.
-- **Type never fights the subject's face.** Big type sits on cards or on the side/away from the face; HUD copy sits
-  in the lower third over feet/machinery, with a scrim if the plate is bright.
-- **Scrims over pure text backing.** Left/bottom linear or radial dark scrims (black, 0.3–0.6 strength) keep type
-  legible over white jerseys and bright skies. On the orbit the scrim is a hard horizontal ramp: black to x = 760,
-  clearing by x = 1280.
-- **Shadow = depth.** All canvas alpha gets a small drop shadow (offset +4,+3 px, blur σ3.2, 62 % strength, capped
-  at 0.85) before the colour composite, so type survives busy highlights.
-- **Numbers format like broadcast:** `7×`, `106`, `5,301.5`, `07 / 07`, `2014 — 2020` (en dash, thin spaces around
-  the separators), tracking 0.16–0.24 on small caps lines.
-- **Red type is exact:** Rosso Corsa `#FF2800` = float `(255, 40, 0)`. Composite it before the film finish so red
-  gets its own halation and the shared grain; never tint the whole frame red, never use pure `#FF0000`.
-- **Bigger is not better.** When display type started competing with the subject (the MOVE 37 "Lower Type" pass),
-  scaling display type down ~55–65 % while keeping all copy fixed the film. The subject must be the biggest thing
-  in the frame most of the time.
+**Rules that held up**
+- **One idea per block.** A card says one thing; a footage block carries one HUD and at most one big kinetic word.
+  Copy that narrates what the viewer can already see gets cut.
+- **Copy is factual and verified.** Numbers, dates and names come from sources checked on a stated date. Prefer
+  positive, real achievements; never dress non-records as records. Record the facts list in the docs.
+- **No self-labels.** Never put the cut name, runtime, codec, version or "archive cut" on screen. Only in-universe
+  meta text is allowed (a film-credit style "A … FILM / year" line).
+- **Type lands with motion.** Words enter with ease-out presence ramps (small slide/scale-from ≈ 1.1 and a short
+  alpha ramp), timed to the beat. No bouncy/elastic easing.
+- **Type never fights the face.** Big type sits on cards or on the side away from the face; HUD copy sits in the
+  lower third over feet/machinery; scrims darken bright plates where needed.
+- **Scrims over text backing.** Linear/radial dark scrims (black, ~0.3–0.6) keep type legible over white jerseys
+  and bright skies. Over a busy full-frame plate, a horizontal scrim can clear from black behind a dial to full
+  image across the other half.
+- **Shadow = depth.** Give all type/graphic alpha a small soft drop shadow before colour compositing so it
+  survives busy highlights.
+- **Numbers look like broadcast:** consistent separators (`·`, en dashes in ranges), `7×` style multipliers,
+  thousands separators, leading zeros where used.
+- **Ink is exact.** One accent colour, a precise value (e.g. Rosso Corsa `#FF2800`). Composite it before the film
+  finish so the ink gets its own halation and the shared grain. Never tint the whole plate for an ink-type variant.
+- **Bigger is not better.** If display type starts competing with the subject, scale the display sizes down
+  (30–65 %) while keeping every word — the subject should be the biggest thing in the frame most of the time.
 
-**Typography anti-patterns:** more than two families; drop shadows/outlines/bevels on type; more than one accent
-colour plus neutral; all-caps paragraphs; text over a face; copy that narrates what the viewer can see; a title on
-every single shot (sparse is a choice — 25 of 42 blocks can carry no type at all).
+**Type anti-patterns:** more than two families; outlines/drop-shadow effects on type; an accent colour plus
+several other accents; all-caps paragraphs; text over a face; copy that narrates the obvious; a title on every
+shot (a sparse pass with no type on half the blocks is a legitimate study).
 
 ---
 
 ## 7. Motion and FX grammar
 
-Every FX is optional and must serve a cut, a beat or a landing. The palette that worked:
+Every FX is optional and must serve a cut, a beat or a landing.
 
 | Effect | How | When |
 |---|---|---|
-| hard cut on the beat | block boundary at the grid (±2 f) | every cut |
-| one-frame flash on entry | `img + amp·e^(−j/1.15)`, amp 30 (≥3 f), 14 (2 f), 6 (1 f) | new scenes, flashes |
-| echo punch | `screen(img, warp(img, ±dx))` on frame 0 of a span | punch-ins, orbit records, embrace |
-| zoom/smear blur on entry | `zoom_blur` / `motion_blur` averaging 5 warped copies | car shots, night track, pans |
-| glitch / VHS tear | seeded horizontal band shifts, scanline darkening, noise blocks | entries of raw/hard scenes (CROWN 07, 2008 onboard, champagne, TGT) |
-| anamorphic streak | horizontal gaussian line + wide glow | every new scene, low intensity |
-| diagonal sweep | moving gaussian band | cards, hero shots, title slam |
-| particles | seeded drifting dots, white alpha, small | over cards and dark plates |
-| viewfinder bracket | four corner L-brackets growing in | footage HUDs ("camera-look") |
-| plus grid | small registration plus marks in the bars | chrome on every footage block |
-| double exposure | second graded clip ghost at 0.15–0.34 over the plate | card ghosts, flag+trophy, diptych |
-| diptych / triptych | sliding two/three panels with separate clips & grading | contrasts (`THE ROOKIE | THE CHAMPION`, `THREE CROWNS`) |
-| hold / slow push | 1.02→1.10 zoom over the block, 24–44 frames | celebration peaks, lockup (`x26_wall` 116 f) |
+| hard cut on the beat | block boundary on the grid (±2 frames) | every cut |
+| one-frame flash on entry | add decaying brightness `amp·e^(−j/τ)`; scale amplitude with the span (bigger spans can take more, 1-frame flashes need only a little) | new scenes, flashes |
+| echo punch | screen-blend warped copies of frame 0 for the first 1–2 frames | punch-ins, list entries, embraces |
+| zoom / smear blur on entry | average of several slightly zoomed/translated copies | car shots, night tracks, pans |
+| glitch / VHS tear | seeded horizontal band shifts, scan-line darkening, noise blocks | raw/hard scene entries |
+| anamorphic streak | gaussian line + wide glow | every new scene at low strength |
+| diagonal sweep | moving gaussian band | cards, hero shots, title slams |
+| particles | seeded drifting dots on the type layer | dark plates and cards |
+| viewfinder bracket | four corner L-brackets growing in | camera-look HUDs |
+| registration plus marks | small crosses in bars | chrome on footage blocks |
+| double exposure | second graded clip ghost at low opacity | card ghosts, flag+trophy style pairings |
+| diptych / triptych | sliding two/three panels with separate clips | contrasts, three moments at once |
+| hold / slow push | slow zoom or hold over the block | celebration peaks, final lockup backplate |
 
-**Rules:**
-- **Acceleration reads as a spin.** A list of records plays spans 5, 4, 4, 3×8, 2×10, 1×13 frames (70 f total) and
-  is *cut off mid-lap by the clap* — no deceleration, no landing, no duplicate rows. Cutting a long montage early
-  is free: generate the whole schedule, play its first frames, cut.
-- **Flash amplitude scales with span.** A 1-frame flash needs only 6–14 extra brightness; 30 would white-out the
-  strobe.
-- **Ripple-free randomness.** All FX random choices are seeded by the frame index; re-rendering a single frame in
-  a new process yields the identical frame.
-- **Pace by measurement:** SEVEN.'s B&W master: median changed area 33 %, 94.8 % of frame pairs change ≥ 8 %,
-  0 % under 1 %; the strongest passage is the 12.6–14.0 s card+champagne+flag run (56.7 %); quiet passages are
-  deliberate holds (arms-up hero 13.7 %, final lockup 8.9 %). `tempo.py` measures it; don't guess.
+**Rules**
+- **Acceleration reads as motion.** A list of items can run windows that shorten (e.g. 5, 4, 4, 3×8, 2×10,
+  1×13 frames) and be *cut off mid-lap by a musical event* — no deceleration, no landing, no duplicate rows.
+- **Flash amplitude scales inversely with span.** A 1-frame flash at high amplitude whites out the strobe.
+- **Deterministic randomness.** Seed every FX choice from `(seed, frame index)`; a single frame rendered in a new
+  process must be identical.
+- **Measure pace.** Use `tempo.py` (median changed area, % of pairs changing ≥ 8 %, < 1 % pairs) and inspect
+  quiet runs. Strongest passage should be a deliberate montage/card run; quietest should be deliberate holds.
+  Worked-example values are sanity bands, not targets: they depend on footage and length.
 
 ---
 
 ## 8. Pacing and holds
 
-- **30 fps, 1026 frames, 34.2 s, 103 BPM, 13 bars of 70 f + 116 f finale.** Bar = 4 beats = 70 frames.
-- **Typical block lengths:** 14–26 frames for a shot (0.47–0.87 s); 35 frames for a half-bar card or a full
-  champagne beat; 38–50 frames for a hero celebration or an overtake; 116 frames for the final lockup backplate.
-- **Holds are earned by gesture, not by emptiness.** 37 f hero arms-up hold; 17 f CROWN 07; 18 f per memory.
-- **Three memories, then one continuous backplate.** No cross-fading loop of five clips — one un-looped 116-frame
-  shot under the lockup. Calm, non-repeating endings.
-- **The opening is a question.** Cold open: title slam → 2026 fastest era → 2008 origin → 2020 throw; it promises
-  "how did he get from there to here?" and the chapters answer it.
-- **Silence is an accent.** The orbit has no dedicated whoosh or tick; the existing crown→red build swell rises
-  underneath and its impact lands on the next card.
+- Pick the bar length from the song (`4 × 60/BPM` s → frames). Plan the cut on bars; mid-beat accents are fine
+  when intentional.
+- **Typical block lengths:** ~0.4–0.9 s for a cut (12–26 f at 30 fps), ~1.2 s for a half-bar card or full beat
+  (35 f), 1.5–2 s for a hero gesture or a longer action (45–60 f), up to 3–4 s for the final lockup backplate.
+- **Holds are earned by gesture** (an arms-up completion, a slow push on a portrait) or by a card being read —
+  never by empty frames.
+- **Ending:** calmer, non-repeating. E.g. 2–3 short memories then one continuous un-looped backplate under the
+  final lockup; clean fade (≈ 20 frames).
+- **Opening:** a question in 2–3 shots — a title slam, a glimpse of the latest era, the origin — then the chapters.
+- **Silence is an accent.** If the music builds under a montage, let it; a dedicated effect can hurt.
 
 ---
 
-## 9. What was rejected (and why it matters)
+## 9. What gets rejected (and the principle behind it)
 
 | Rejected thing | Why | Principle |
 |---|---|---|
-| Paper-cut layer: stickers, torn cards, tape, stars, checkered scrap panels | The real footage + type was stronger; scrapbook graphics dated it | Real footage and type only; no gimmick overlay |
-| 1.2× pitched/sped-up instrumental | User wanted the supplied song as recorded | Instrumental at original speed/pitch, always |
+| Paper-collage layer (stickers, torn cards, tape, stars, checkered scraps) | The real footage + type was stronger; scrapbook graphics dated it | Real footage and type only; no gimmick overlay |
+| Pitching/speeding the supplied song | The supplied track is the brief | Original speed/pitch, always |
 | Voice in front + music ducking | Song must stay the lead; ducking pumps | Never duck; layer behind |
-| Echo/reverb on commentary | Sounded like an effect, not a room | Room = band-pass + level + fades, no echo |
-| Commentary's first dry placement | "Through goes" led the picture by ~0.8 s | Audio follows picture (moved +0.35 s) |
-| Technical self-labels (`B&W FX CUT / 34.2 SEC`, `ARCHIVE CUT`) | Meta-noise | No self-labels on screen |
-| Song-title words/thesis words on screen (`LESS`, `DOUBT`, …) | Belonged to the rejected paper edit | Film is titled `SEVEN.`; copy is career facts |
-| Two record-book sections (one at bar 6, one at 17.5 s) | Repetition | One section, one place; move, don't duplicate |
-| Record book playing its full 70 f (2.33 s) | Too long; killed the run into the clap | Play only its first 17 f and cut mid-spin |
-| A 15-frame spinner at 17.5 s | Abrupt; lost the acceleration | Non-linear spans (5,4,4,3…), cut by the clap |
-| Spin sound: swell, detent tick, exit whoosh | Ticking/sfx clutter | No dedicated spin SFX; let the music build |
-| Wait/drought stats on the records dial | User: only positive, real records | Curate for the thesis; verify every figure |
-| `CAREER WIN #105` sublabel (wrong/dated) | Factual error | Facts checked; 106 wins after Barcelona 2026 |
-| Giant display type covering the subject (MOVE 37) | Type competed with Hamilton | Scale display type to serve the image |
-| Two stray club-word cards; "ARBITRARY WORDS" | Meaningless decoration | Every word earns its place |
-| 1080p "previews" | Wasted the moment; slower review loop | 720p previews only |
-| Full 70-frame orbit re-issued at the end of a run | Duplicate replay caused by stale chunks | Variants must be frame-aligned to one timeline |
+| Echo/reverb on commentary | Sounds like an effect, not a room | Room = band-pass + level + fades, no echo |
+| Dry voice leading picture | Described action before it happened | Audio follows picture |
+| Technical self-labels (`B&W FX CUT`, runtime, codec) | Meta-noise | No self-labels on screen |
+| Song-title words or theses on screen | Belonged to another edit | Film has its own title; copy is subject facts |
+| Two copies of one section | Repetition | One section, one place; move, don't duplicate |
+| A long spinner/list playing its full lap | Too long; killed the run into the next hit | Cut it mid-motion on a musical event |
+| Spin sound (swell, detent tick, exit whoosh) | Clutter against music | No dedicated effect if music carries it |
+| Negative/drought stats posing as records | Reviewer: only positive, real records | Curate for the thesis; verify every figure |
+| Giant display type covering the subject | Type competed with the subject | Scale type to serve the image |
+| Arbitrary decorative words | Meaningless | Every word earns its place |
+| Full-resolution "previews" | Slower review, spoiled the final master | Preview at requested size only |
+| Stale-cache replay in a variant | Variant appeared twice / in the wrong look | Variants align frame-exact to one timeline |
 
 ---
 
 ## 10. Working with a reviewer
 
-- **Their words are the spec.** Write down the note verbatim, translate it into one change, make only that change,
-  show the proof. If a note is ambiguous ("the later clips are still B&W in the orbit thing"), test the whole
-  region — and say what you measured.
-- **Preview → approve → master.** Small, fast, honest previews (720p) with a strip and numbers; once approved,
-  render the 1080p master once and never touch it again. Every later note becomes a new variant or an audio-only
-  remux, not an overwrite.
+- **Their words are the spec.** Write the note down, translate it into one change, make only that change, show
+  the proof. If a note is ambiguous, test the whole region and report what you measured.
+- **Preview → approve → master.** Small, honest previews with a strip and numbers; once approved, render the
+  master once and never touch it again. Later notes become new variants or audio-only remuxes, not overwrites.
 - **Report what you verified and what you did not.** Numbers beat adjectives: frames, seconds, LUFS, dBTP, MD5,
-  byte size, chroma. Note the limits (archive HUD tags still in the footage, illustrative pictures for abstract
-  records, music not cleared).
-- **Own mistakes quickly.** A stale chunk bug produced B&W orbit frames the reviewer spotted before I did; the
-  right reply was the root cause, the fix, a before/after strip and the numbers.
-- **Keep a log.** README section per cut: what it is, what is in it, verification numbers, rebuild commands;
-  credits file for sources and licences. Future-you and other agents will rely on it.
+  bytes, chroma. Note the limits (source artefacts in footage, illustrative pictures, uncleared music).
+- **Own mistakes quickly.** If a bug produced what the reviewer spotted, reply with root cause, fix, before/after
+  strip and numbers.
+- **Keep a log.** One doc section per cut: what it is, what is in it, verification numbers, rebuild commands; a
+  credits file for sources and licences. Future-you and other agents rely on it.

@@ -1,7 +1,8 @@
 # Case study — SEVEN. (Lewis Hamilton archive edit) and its look variants
 
-The concrete record behind [../SKILL.md](../SKILL.md). Use it as a worked example: numbers to expect, failure
-modes to recognise, commands that were actually run.
+**This is the worked-example appendix: every project-specific name, number, path and command lives here.** The
+general method is in [../SKILL.md](../SKILL.md) and the other references; read those for principles, read this for
+a concrete instance: numbers to expect, failure modes to recognise, commands that were actually run.
 
 Project: a 34.2 s fan edit of Lewis Hamilton's career cut to a supplied 103 BPM instrumental. 42 blocks, 1026 frames,
 1920×1080 @ 30 fps. Ten FORMULA 1 / Formula 1 Videos YouTube highlight sources (54 archive clips in
