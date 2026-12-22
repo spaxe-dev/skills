@@ -1,6 +1,6 @@
 # skills
 
-A curated, security-reviewed library of **134 agent skills** for OpenCode, plus **59 upstream pstack workflows** for engineering practice. The curated collection was downloaded, read, scored and audited before installation. The pstack pack is retained as an upstream collection at the owner's request.
+A curated, security-reviewed library of **135 agent skills** for OpenCode, plus **59 upstream pstack workflows** for engineering practice. The curated collection (134 skills plus the authored `bw-swap-editing`, added 22 Dec 2026) was downloaded, read, scored and audited before installation. The pstack pack is retained as an upstream collection at the owner's request.
 
 ```
 3d/                    24   Three.js r186 · R3F · GLSL · GSAP (official) · Blender
@@ -8,6 +8,7 @@ frontend/              17   design direction · anti-slop UI · React/Next perf 
 backend/               21   MongoDB · Postgres · Redis (all official) · FastAPI · architecture · GraphQL
 resume-career/         10   ATS · bullets · metrics · tailoring · LinkedIn · portfolio · GitHub
 engineering-practices/ 16   TDD · review · debugging · git · CI/CD · ADRs · security · launch
+video/                  1   archive-footage B&W FX editing + look-swap variants · timeline, render, master QC
 unslop/                46   de-slop diffs · thermo-nuclear review · interface + motion craft · design vocabulary
 pstack/                 59   engineering principles and rigorous task workflows from pstack
 ```
@@ -64,7 +65,7 @@ Measured on this library: **~9.2k tokens of descriptions per step** (~0.9% of a 
 }
 ```
 
-## The six chains (what this library is actually for)
+## The seven chains (what this library is actually for)
 
 Skills are most useful **chained**. These are the sequences that matter; full detail in [docs/WORKFLOWS.md](docs/WORKFLOWS.md).
 
@@ -86,6 +87,9 @@ Skills are most useful **chained**. These are the sequences that matter; full de
 **6 · De-slop what the agent just built**
 `deslop` (diff hygiene) → `thermo-nuclear-code-quality-review` (structure) → `grill-me` (interrogate the plan) → `create-verification-skill` (prove it works) → `impeccable` or `better-interface` (visual craft) → `design-critique-loop` (score it) → `verification-before-completion` (gate)
 
+**7 · Cut real archive footage into a B&W FX film (and its look variants)**
+`source-anything` (separate repo: find, verify, download and credit real footage) → `bw-swap-editing` (timeline, blocks, type, grade, audio, previews, master renders) → `verification-before-completion` (delivery gates)
+
 ## What was selected, and why
 
 Full catalogue with install counts: [docs/SKILLS.md](docs/SKILLS.md). Scoring and rejections: [docs/EVALUATION.md](docs/EVALUATION.md).
@@ -96,7 +100,7 @@ The selection rule was **authority first, adoption second, depth third**:
 - **Named professionals** where no official skill exists: Addy Osmani's `agent-skills` (web-perf + lifecycle), Paul Bakaus-derived design discipline via `educlopez/ui-craft` (instruction-only fork, no binary), Matt Pocock's `codebase-design`/`domain-modeling`, Trail of Bits security review.
 - **Specialist packs with current versions**: CloudAI-X Three.js targets r186 / R3F 9.8 / drei 10.7 and ships a "Common Mistakes" section per skill — that currency is why it beat larger, older 3D packs.
 - **Career**: `dabydat/resume-builder-skill` (Harvard + r/EngineeringResumes references) plus Param Choudhary's 8 specialisers, each with a distinct job.
-- **Three authored workflow skills** fill gaps no upstream skill covered well: `product-visualization-pipeline`, `design-critique-loop`, `github-profile-showcase`.
+- **Four authored workflow skills** fill gaps no upstream skill covered well: `product-visualization-pipeline`, `design-critique-loop`, `github-profile-showcase`, and `bw-swap-editing` (added 22 Dec 2026 — archive-footage B&W FX editing and look-swap variants: timeline/sync math, engine components, typography, audio, rendering, master QC; distilled from the SEVEN. fan-edit project).
 - **Anti-slop pack** (added 12 Dec 2026 from [The Coding Sloth's "Useful AI Skills That'll Clean Your Slop"](https://www.youtube.com/watch?v=e4fd9cG3N2Q)): `cursor/plugins` team kit, `cloudflare/oxlint-config`, Matt Pocock's `grill-me`/`grilling`, Jakub Krehel's `better-*` interface pack, Emil Kowalski's motion pack, and `pbakaus/impeccable` — kept together under `unslop/` because they are one workflow, not five separate domains.
 - **Pstack engineering pack** (added 12 Dec 2026 from [backnotprop/pstack](https://github.com/backnotprop/pstack)): 59 portable workflows and principles; the pack retains its upstream MIT license.
 
@@ -151,7 +155,7 @@ Do **not** trim descriptions of the skills you rely on for auto-activation (`ui-
 <category>/<skill-id>/SKILL.md     the skill
 <category>/<skill-id>/references/  optional depth, loaded on demand
 <category>/<skill-id>/scripts/     optional helpers (reviewed, never auto-run)
-docs/SKILLS.md                     full catalogue (134 curated + 59 pstack rows)
+docs/SKILLS.md                     full catalogue (135 curated + 59 pstack rows)
 docs/EVALUATION.md                 scorecard + per-category rankings
 docs/EVALUATION-REJECTED.md        rejected candidates and why
 docs/RESEARCH.md                   how the search was done, what was inspected
@@ -165,6 +169,6 @@ scripts/verify.ps1                 re-validate structure, IDs, links
 
 ## Provenance and licences
 
-Each skill keeps its upstream `license` field where one was present. Origins are recorded per skill in `manifest.json` and summarised in [NOTICE.md](NOTICE.md). The three authored skills and the repository scaffolding are MIT (see [LICENSE](LICENSE)).
+Each skill keeps its upstream `license` field where one was present. Origins are recorded per skill in `manifest.json` and summarised in [NOTICE.md](NOTICE.md). The authored skills (`product-visualization-pipeline`, `design-critique-loop`, `github-profile-showcase`, `bw-swap-editing`) and the repository scaffolding are MIT (see [LICENSE](LICENSE)).
 
 Front matter was normalised on install: Claude-only `allowed-tools` keys were removed, weak descriptions were rewritten for OpenCode's description-driven discovery, and one broken upstream link in `ui-craft` was repaired (the example file was copied in). No instruction bodies were otherwise edited.

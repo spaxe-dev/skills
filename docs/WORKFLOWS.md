@@ -1,6 +1,6 @@
 # Workflows
 
-Six chains that turn 134 skills into a working system. Each chain is a sequence with gates - not a prompt to paste. Say the first line, and the skills load as the work reaches them.
+Seven chains that turn 135 skills into a working system. Each chain is a sequence with gates - not a prompt to paste. Say the first line, and the skills load as the work reaches them.
 
 ---
 
@@ -150,6 +150,36 @@ deslop                        → diff against main: stray comments, defensive n
 **Order matters:** `deslop` removes the noise so the structural review sees real code; `grill-me` runs before the rewrite so you do not polish the wrong design; verification runs last so every claim is reproducible.
 
 **Narrow cuts:** `@deslop` on a diff, `@thermo-nuclear-code-quality-review` on a branch, `@better-ui` or `@better-typography` on one screen, `@review-animations` on motion only. `impeccable` is the broadest of the design skills and the only one that runs a downloaded engine - see [EVALUATION-REJECTED.md](EVALUATION-REJECTED.md) before first use.
+
+---
+
+## 7 · Archive-footage B&W FX edit + look swaps
+
+**Say:** "Cut this archive footage to the supplied track in the B&W FX style" or "Make a red-type / colour-orbit variant of the approved cut."
+
+```
+source-anything (separate repo)  ← credited real footage: research, verify, download, CREDITS.md
+  → bw-swap-editing              ← the conductor: clip bank → 42-block timeline → engine (blocks, grade,
+                                    Skia type canvas, finish) → audio (untouched song, sparse SFX, room-filtered
+                                    commentary) → 720p preview → approval → single-pass 1080p master
+  → bw-swap-editing/scripts      ← verify_master.py (atoms/codec/CFR/decode/MD5/EBU R128)
+                                    audit_swap.py (shift-0 alignment, change scope, chroma/bars)
+                                    make_assets.py (poster + labelled contact sheet)
+  → verification-before-completion  ← evidence from the decoded master before saying done
+```
+
+**Gates (do not skip):**
+
+| Gate | Pass condition |
+|---|---|
+| Timeline | contiguous blocks, sum == 1026 frames, cuts within ±2 frames of the beat grid |
+| Preview | 720p only (1280×720); strip + numbers; reviewer approval before any 1080p master |
+| Sync | A/V offset 0.0 ms, 1026 frames at 30/1 CFR, decoded-audio MD5 identical across masters |
+| Loudness | −14.0 LUFS / LRA ≈ 5–6 / true peak ≤ −1.0 dBTP on the delivered AAC |
+| Swap | non-swapped frames shift 0 vs reference master; swapped frames show the intended change (chroma 27–108 vs 0.5–3.7; bars neutral) |
+| Delivery | a broken local player never changes the codec; masters approved earlier stay byte-identical |
+
+**Single-topic requests:** use `bw-swap-editing` references directly (`engine-components.md` for the renderer, `timeline-and-sync.md` for drift/sync bugs, `audio-craft.md` for commentary drops, `rendering-and-delivery.md` for encode/QC).
 
 ---
 

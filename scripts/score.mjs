@@ -71,6 +71,7 @@ const cats = [
   ['backend', 'Backend & Architecture'],
   ['resume-career', 'Resume & Career'],
   ['engineering-practices', 'Engineering Practice'],
+  ['video', 'Video Editing'],
 ];
 
 const out = [];

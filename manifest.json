@@ -200,6 +200,7 @@
     { "category": "pstack", "id": "technical-writing", "src": "skills/technical-writing", "origin": "github.com/backnotprop/pstack", "installs": null },
     { "category": "pstack", "id": "typescript-best-practices", "src": "skills/typescript-best-practices", "origin": "github.com/backnotprop/pstack", "installs": null },
     { "category": "pstack", "id": "unslop", "src": "skills/unslop", "origin": "github.com/backnotprop/pstack", "installs": null },
-    { "category": "pstack", "id": "why", "src": "skills/why", "origin": "github.com/backnotprop/pstack", "installs": null }
+    { "category": "pstack", "id": "why", "src": "skills/why", "origin": "github.com/backnotprop/pstack", "installs": null },
+    { "category": "video", "id": "bw-swap-editing", "src": "video/bw-swap-editing", "origin": "authored", "installs": null }
   ]
 }

@@ -1,6 +1,6 @@
 # Skill catalogue
 
-134 curated skills and 59 upstream pstack skills. **Installs** is the skills.sh installation count at research time (10 Dec 2026) - evidence of adoption, not a quality score. Skills marked *authored* were written for this library.
+135 curated skills (the 134-skill curated library plus the authored `bw-swap-editing`, added 22 Dec 2026) and 59 upstream pstack skills. **Installs** is the skills.sh installation count at research time (10 Dec 2026) - evidence of adoption, not a quality score. Skills marked *authored* were written for this library.
 
 ## 3D & Motion (`3d/`)
 
@@ -114,6 +114,12 @@
 | `systematic-debugging` | obra/superpowers | 369,800 | Root-cause debugging discipline for any bug, failing test, broken build or unexpected behaviour: reproduce it, isolate the smallest failing case, test one hypothesis a... |
 | `test-driven-development` | addyosmani/agent-skills | 88,400 | Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove... |
 | `verification-before-completion` | obra/superpowers | 310,200 | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before ma... |
+
+## Video Editing (`video/`)
+
+| ID | Source | Installs | What it does |
+|---|---|---|---|
+| `bw-swap-editing` | *authored* (22 Dec 2026) | - | Cut real archive footage into a B&W FX film (block timeline, Skia type/HUD tags, film finish) and render look variants from one immutable frame-exact timeline: Ferrari-red type, full colour, colour inside one block. Covers beat/A-V sync, room-filtered background commentary with no ducking, 720p previews, 1080p single-pass delivery, chunks-vs-single-pass, swap alignment/chroma audits, master QC. Includes `references/` (first principles, engine components, timeline and sync, audio, rendering and delivery, a 174-item Dos and Don'ts catalogue, SEVEN. case study) and three tested scripts (`verify_master.py`, `audit_swap.py`, `make_assets.py`). |
 
 ## Anti-Slop (`unslop/`)
 

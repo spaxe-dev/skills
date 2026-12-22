@@ -42,6 +42,7 @@ MIT, © 2026 (see [LICENSE](LICENSE)):
 - `3d/product-visualization-pipeline`
 - `frontend/design-critique-loop`
 - `resume-career/github-profile-showcase`
+- `video/bw-swap-editing` (added 22 Dec 2026)
 - repository scaffolding: `README.md`, `docs/`, `scripts/`, `manifest.json`
 
 ## Modifications made to upstream skills

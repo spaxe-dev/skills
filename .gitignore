@@ -21,3 +21,7 @@ docs/3d-brief.md
 .env.*
 *.pem
 *.key
+
+# Python
+__pycache__/
+*.pyc

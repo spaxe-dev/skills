@@ -51,7 +51,7 @@ foreach ($s in $skills) {
   }
 }
 
-$byCategory = Get-ChildItem $Root -Directory | Where-Object { $_.Name -in @("3d","frontend","backend","resume-career","engineering-practices","unslop","pstack") }
+$byCategory = Get-ChildItem $Root -Directory | Where-Object { $_.Name -in @("3d","frontend","backend","resume-career","engineering-practices","video","unslop","pstack") }
 Write-Host "Root      : $Root"
 Write-Host "Skills    : $($skills.Count)"
 Write-Host "Unique IDs: $($ids.Count)"
